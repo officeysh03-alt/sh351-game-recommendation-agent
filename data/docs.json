@@ -1,0 +1,212 @@
+{
+  "620": {
+    "text": "두 사람이 별도 협동 캠페인에서 포털을 연결해 실험실 퍼즐을 함께 풉니다.",
+    "url": "https://store.steampowered.com/app/620/?l=english",
+    "date": "2026-12-16",
+    "passages": [
+      {
+        "keys": [
+          "협동"
+        ],
+        "text": "협동 모드는 두 사람을 위한 별도 이야기와 실험실로 구성됩니다."
+      },
+      {
+        "keys": [
+          "싱글"
+        ],
+        "text": "혼자 할 때는 실험실을 탐색하며 새로운 퍼즐 장치를 다룹니다."
+      }
+    ],
+    "solo": "혼자 할 때는 실험실을 탐색하며 새로운 퍼즐 장치를 다룹니다."
+  },
+  "582500": {
+    "text": "성 안에서 떨어진 두 사람이 무전기로 각자 보이는 단서를 설명해 탈출합니다. 양쪽 모두 마이크가 필요합니다.",
+    "url": "https://store.steampowered.com/app/582500/?l=english",
+    "date": "2026-12-16",
+    "passages": [
+      {
+        "keys": [
+          "무전",
+          "협동",
+          "탈출"
+        ],
+        "text": "두 사람은 성 안의 서로 다른 장소에서 무전기로 정보를 주고받아 출구를 찾습니다."
+      }
+    ],
+    "notice": "양쪽 모두 마이크가 필요합니다."
+  },
+  "677160": {
+    "text": "서로 다른 역할을 맡은 두 사람이 성 안에서 정보를 교환하며 퍼즐을 풉니다. 양쪽 모두 마이크가 필요합니다.",
+    "url": "https://store.steampowered.com/app/677160/?l=english",
+    "date": "2026-12-16",
+    "passages": [
+      {
+        "keys": [
+          "역할",
+          "협동"
+        ],
+        "text": "비대칭 역할 때문에 두 사람이 접하는 정보가 달라 상대방에게 상황을 설명해야 합니다."
+      }
+    ],
+    "notice": "양쪽 모두 마이크가 필요합니다."
+  },
+  "865360": {
+    "text": "남극 기지에서 두 사람이 구조 신호를 따라가며 무전으로 단서를 맞춥니다. 양쪽 모두 마이크가 필요합니다.",
+    "url": "https://store.steampowered.com/app/865360/?l=english",
+    "date": "2026-12-16",
+    "passages": [
+      {
+        "keys": [
+          "구조",
+          "협동",
+          "무전"
+        ],
+        "text": "두 대원이 남극 기지에서 조난 신호를 받고 구조에 나서며 함께 퍼즐을 풉니다."
+      }
+    ],
+    "notice": "양쪽 모두 마이크가 필요합니다."
+  },
+  "400": {
+    "text": "벽에 두 포털을 열어 물체와 자신의 이동 경로를 바꾸며 실험실을 통과합니다.",
+    "url": "https://store.steampowered.com/app/400/?l=english",
+    "date": "2026-12-16",
+    "passages": []
+  },
+  "736260": {
+    "text": "글자 블록을 밀어 승리 조건이나 조종 대상을 바꾸며 길을 엽니다.",
+    "url": "https://store.steampowered.com/app/736260/?l=english",
+    "date": "2026-12-16",
+    "passages": []
+  },
+  "1426210": {
+    "text": "인형이 된 부부를 한 명씩 맡아 서로 다른 능력을 조합해 장애물을 넘습니다.",
+    "url": "https://store.steampowered.com/app/1426210/?l=english",
+    "date": "2026-12-16",
+    "passages": []
+  },
+  "477160": {
+    "text": "흐느적거리는 몸으로 물체를 잡고 옮기며 꿈속 지형을 통과합니다.",
+    "url": "https://store.steampowered.com/app/477160/?l=english",
+    "date": "2026-12-16",
+    "passages": [
+      {
+        "keys": [
+          "물리",
+          "탐험"
+        ],
+        "text": "물리 법칙에 따라 움직이는 캐릭터로 발판과 장애물을 넘어 여러 경로를 탐색합니다."
+      }
+    ]
+  },
+  "413150": {
+    "text": "물려받은 농장을 정리하고 작물을 기르며 마을 사람들과 관계를 맺습니다.",
+    "url": "https://store.steampowered.com/app/413150/?l=english",
+    "date": "2026-12-16",
+    "passages": []
+  },
+  "105600": {
+    "text": "지하를 파서 자원을 모으고 건물을 짓고 적과 싸우며 세계를 탐험합니다.",
+    "url": "https://store.steampowered.com/app/105600/?l=english",
+    "date": "2026-12-16",
+    "passages": []
+  },
+  "448510": {
+    "text": "변하는 주방에서 재료 손질과 조리, 서빙을 나눠 주문을 처리합니다.",
+    "url": "https://store.steampowered.com/app/448510/?l=english",
+    "date": "2026-12-16",
+    "passages": [
+      {
+        "keys": [
+          "요리",
+          "역할",
+          "협동"
+        ],
+        "text": "동료와 손질, 조리, 서빙을 분담해 주문을 시간 안에 처리합니다."
+      }
+    ]
+  },
+  "728880": {
+    "text": "동료에게 재료를 던져 전달하고 조리 순서를 맞춰 음식을 내놓습니다.",
+    "url": "https://store.steampowered.com/app/728880/?l=english",
+    "date": "2026-12-16",
+    "passages": [
+      {
+        "keys": [
+          "요리",
+          "역할",
+          "협동"
+        ],
+        "text": "동료에게 재료를 던져 주방을 오가는 동선을 줄일 수 있습니다."
+      }
+    ]
+  },
+  "945360": {
+    "text": "승무원은 임무를 수행하며 사칭자를 찾고 사칭자는 정체를 숨깁니다.",
+    "url": "https://store.steampowered.com/app/945360/?l=english",
+    "date": "2026-12-16",
+    "passages": []
+  },
+  "367520": {
+    "text": "폐허가 된 곤충 왕국을 탐험하고 적과 싸워 새로운 통로를 발견합니다.",
+    "url": "https://store.steampowered.com/app/367520/?l=english",
+    "date": "2026-12-16",
+    "passages": [
+      {
+        "keys": [
+          "탐험"
+        ],
+        "text": "곤충 왕국의 지하 통로를 탐험하고 강한 적과 싸웁니다."
+      }
+    ]
+  },
+  "1145360": {
+    "text": "신들의 축복을 조합해 지하 세계 탈출을 반복해서 시도합니다.",
+    "url": "https://store.steampowered.com/app/1145360/?l=english",
+    "date": "2026-12-16",
+    "passages": [
+      {
+        "keys": [
+          "탈출"
+        ],
+        "text": "지하 세계에서 탈출을 시도할 때마다 여러 신의 힘을 새롭게 조합합니다."
+      }
+    ]
+  },
+  "588650": {
+    "text": "매번 달라지는 성을 탐색하며 무기를 바꾸고 적의 공격을 피합니다.",
+    "url": "https://store.steampowered.com/app/588650/?l=english",
+    "date": "2026-12-16",
+    "passages": [
+      {
+        "keys": [
+          "탐험"
+        ],
+        "text": "체크포인트 없이 매번 달라지는 성을 탐험하고 다시 도전합니다."
+      }
+    ]
+  },
+  "504230": {
+    "text": "점프와 공중 대시, 벽타기로 가시를 피해 산 정상에 도전합니다.",
+    "url": "https://store.steampowered.com/app/504230/?l=english",
+    "date": "2026-12-16",
+    "passages": []
+  },
+  "646570": {
+    "text": "전투 후 카드를 골라 덱을 만들고 다음 경로를 선택하며 탑을 오릅니다.",
+    "url": "https://store.steampowered.com/app/646570/?l=english",
+    "date": "2026-12-16",
+    "passages": []
+  },
+  "1794680": {
+    "text": "몰려오는 적 사이를 이동하며 무기를 강화해 새벽까지 살아남습니다.",
+    "url": "https://store.steampowered.com/app/1794680/?l=english",
+    "date": "2026-12-16",
+    "passages": []
+  },
+  "632360": {
+    "text": "외계 행성에서 장비를 모으고 점점 강해지는 적을 상대하며 탈출을 시도합니다.",
+    "url": "https://store.steampowered.com/app/632360/?l=english",
+    "date": "2026-12-16",
+    "passages": []
+  }
+}

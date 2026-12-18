@@ -1,0 +1,79 @@
+실제 MCP stdio · LangGraph · 문서 검색 · 규칙 응답 · LLM 미사용
+입력 아직 안 담은 2인 퍼즐 게임 추천해 줘
+MCP find_games {'filters': {'n': 2, 'tags': ['퍼즐'], 'mode': '', 'ui': False, 'sub': False, 'unseen': True, 'coop': False}} → ['620', '582500', '677160', '865360', '477160']
+Portal 2 | 퍼즐 | 싱글 1인, 온라인 2인, 로컬 2인
+두 사람이 별도 협동 캠페인에서 포털을 연결해 실험실 퍼즐을 함께 풉니다. 2인이 온라인 또는 로컬 방식으로 할 수 있습니다.
+한국어 UI ✓ · 한국어 자막 ✓ | Steam 2026-12-16 https://store.steampowered.com/app/620/?l=english
+
+Human Fall Flat | 퍼즐·플랫포머 | 싱글 1인, 온라인 2~8인, 로컬 인원 미확인
+흐느적거리는 몸으로 물체를 잡고 옮기며 꿈속 지형을 통과합니다. 온라인 2인 조건에 맞습니다.
+한국어 UI ✓ · 한국어 자막 ✓ | Steam 2026-12-16 https://store.steampowered.com/app/477160/?l=english
+
+We Were Here | 퍼즐·어드벤처 | 온라인 2인
+성 안에서 떨어진 두 사람이 무전기로 각자 보이는 단서를 설명해 탈출합니다. 양쪽 모두 마이크가 필요합니다. 온라인 2인 조건에 맞습니다.
+한국어 UI ✓ · 한국어 자막 ✓ | Steam 2026-12-16 https://store.steampowered.com/app/582500/?l=english
+입력 오늘은 좀 지쳤어. 아직 안 담은 2인 퍼즐 게임 추천해 줘
+MCP find_games {'filters': {'n': 2, 'tags': ['퍼즐'], 'mode': '', 'ui': False, 'sub': False, 'unseen': True, 'coop': False}} → ['620', '582500', '677160', '865360', '477160']
+한 편만 먼저 소개할게요.
+Portal 2 | 퍼즐 | 싱글 1인, 온라인 2인, 로컬 2인
+두 사람이 별도 협동 캠페인에서 포털을 연결해 실험실 퍼즐을 함께 풉니다. 2인이 온라인 또는 로컬 방식으로 할 수 있습니다.
+한국어 UI ✓ · 한국어 자막 ✓ | Steam 2026-12-16 https://store.steampowered.com/app/620/?l=english
+후보 수 5 응답 글자 수 600 211
+MCP wishlist {} → []
+입력 포탈 2 담아줘
+MCP get_game {'game_id': '620', 'filters': {'n': 0, 'tags': [], 'mode': '', 'ui': False, 'sub': False, 'unseen': False, 'coop': False}} → ['620']
+Portal 2 | 퍼즐 | 싱글 1인, 온라인 2인, 로컬 2인
+두 사람이 별도 협동 캠페인에서 포털을 연결해 실험실 퍼즐을 함께 풉니다. 분류는 퍼즐입니다.
+한국어 UI ✓ · 한국어 자막 ✓ | Steam 2026-12-16 https://store.steampowered.com/app/620/?l=english
+승인 대기 Portal 2 620
+MCP wishlist {} → []
+거절 저장 취소
+MCP wishlist {} → []
+MCP wishlist {} → []
+입력 포탈 2 담아줘
+MCP get_game {'game_id': '620', 'filters': {'n': 0, 'tags': [], 'mode': '', 'ui': False, 'sub': False, 'unseen': False, 'coop': False}} → ['620']
+Portal 2 | 퍼즐 | 싱글 1인, 온라인 2인, 로컬 2인
+두 사람이 별도 협동 캠페인에서 포털을 연결해 실험실 퍼즐을 함께 풉니다. 분류는 퍼즐입니다.
+한국어 UI ✓ · 한국어 자막 ✓ | Steam 2026-12-16 https://store.steampowered.com/app/620/?l=english
+승인 대기 Portal 2 620
+MCP wishlist {} → []
+MCP add_game {'game_id': '620', 'approved': True} → 추가
+MCP wishlist {} → ['620']
+승인 추가 · 재조회 ['620']
+MCP wishlist {} → ['620']
+MCP wishlist {} → ['620']
+입력 포탈 2 담아줘
+MCP get_game {'game_id': '620', 'filters': {'n': 0, 'tags': [], 'mode': '', 'ui': False, 'sub': False, 'unseen': False, 'coop': False}} → ['620']
+Portal 2 | 퍼즐 | 싱글 1인, 온라인 2인, 로컬 2인
+두 사람이 별도 협동 캠페인에서 포털을 연결해 실험실 퍼즐을 함께 풉니다. 분류는 퍼즐입니다.
+한국어 UI ✓ · 한국어 자막 ✓ | Steam 2026-12-16 https://store.steampowered.com/app/620/?l=english
+승인 대기 Portal 2 620
+MCP wishlist {} → ['620']
+MCP add_game {'game_id': '620', 'approved': True} → 이미 등록됨
+MCP wishlist {} → ['620']
+승인 이미 등록됨 · 재조회 ['620']
+MCP wishlist {} → ['620']
+입력 아직 안 담은 2인 퍼즐 게임 추천해 줘
+MCP find_games {'filters': {'n': 2, 'tags': ['퍼즐'], 'mode': '', 'ui': False, 'sub': False, 'unseen': True, 'coop': False}} → ['582500', '677160', '865360', '477160']
+Human Fall Flat | 퍼즐·플랫포머 | 싱글 1인, 온라인 2~8인, 로컬 인원 미확인
+흐느적거리는 몸으로 물체를 잡고 옮기며 꿈속 지형을 통과합니다. 온라인 2인 조건에 맞습니다.
+한국어 UI ✓ · 한국어 자막 ✓ | Steam 2026-12-16 https://store.steampowered.com/app/477160/?l=english
+
+We Were Here | 퍼즐·어드벤처 | 온라인 2인
+성 안에서 떨어진 두 사람이 무전기로 각자 보이는 단서를 설명해 탈출합니다. 양쪽 모두 마이크가 필요합니다. 온라인 2인 조건에 맞습니다.
+한국어 UI ✓ · 한국어 자막 ✓ | Steam 2026-12-16 https://store.steampowered.com/app/582500/?l=english
+
+We Were Here Too | 퍼즐·어드벤처 | 온라인 2인
+서로 다른 역할을 맡은 두 사람이 성 안에서 정보를 교환하며 퍼즐을 풉니다. 양쪽 모두 마이크가 필요합니다. 온라인 2인 조건에 맞습니다.
+한국어 UI ✓ · 한국어 자막 ✓ | Steam 2026-12-16 https://store.steampowered.com/app/677160/?l=english
+입력 포탈 시리즈 담아줘
+어느 게임 한 편을 말씀하셨나요? Portal 2, Portal
+입력 15인 퍼즐 추천
+MCP find_games {'filters': {'n': 15, 'tags': ['퍼즐'], 'mode': '', 'ui': False, 'sub': False, 'unseen': False, 'coop': False}} → []
+확인된 후보가 없습니다. 어떤 조건을 바꿀까요?
+입력 한국어 자막 온라인 2인 요리 게임 추천
+MCP find_games {'filters': {'n': 2, 'tags': ['요리'], 'mode': '온라인', 'ui': False, 'sub': True, 'unseen': False, 'coop': False}} → ['728880']
+Overcooked! 2 | 요리 | 싱글 1인, 온라인 2~4인, 로컬 2~4인
+동료에게 재료를 던져 전달하고 조리 순서를 맞춰 음식을 내놓습니다. 온라인 2인 조건에 맞습니다.
+한국어 UI ✓ · 한국어 자막 ✓ | Steam 2026-12-16 https://store.steampowered.com/app/728880/?l=english
+검사 완료

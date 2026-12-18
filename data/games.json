@@ -1,0 +1,485 @@
+[
+  {
+    "id": "620",
+    "title": "Portal 2",
+    "aliases": [
+      "포탈2",
+      "포털2"
+    ],
+    "tags": [
+      "퍼즐"
+    ],
+    "modes": {
+      "싱글": [
+        1
+      ],
+      "온라인": [
+        2
+      ],
+      "로컬": [
+        2
+      ]
+    },
+    "ui": true,
+    "sub": true,
+    "url": "https://store.steampowered.com/app/620/?l=english",
+    "date": "2026-12-16"
+  },
+  {
+    "id": "582500",
+    "title": "We Were Here",
+    "aliases": [
+      "위워히어",
+      "위워히어1"
+    ],
+    "tags": [
+      "퍼즐",
+      "어드벤처"
+    ],
+    "modes": {
+      "온라인": [
+        2
+      ]
+    },
+    "ui": true,
+    "sub": true,
+    "url": "https://store.steampowered.com/app/582500/?l=english",
+    "date": "2026-12-16"
+  },
+  {
+    "id": "677160",
+    "title": "We Were Here Too",
+    "aliases": [
+      "위워히어투",
+      "위워히어2"
+    ],
+    "tags": [
+      "퍼즐",
+      "어드벤처"
+    ],
+    "modes": {
+      "온라인": [
+        2
+      ]
+    },
+    "ui": true,
+    "sub": true,
+    "url": "https://store.steampowered.com/app/677160/?l=english",
+    "date": "2026-12-16"
+  },
+  {
+    "id": "865360",
+    "title": "We Were Here Together",
+    "aliases": [
+      "위워히어투게더"
+    ],
+    "tags": [
+      "퍼즐",
+      "어드벤처"
+    ],
+    "modes": {
+      "온라인": [
+        2
+      ]
+    },
+    "ui": true,
+    "sub": true,
+    "url": "https://store.steampowered.com/app/865360/?l=english",
+    "date": "2026-12-16"
+  },
+  {
+    "id": "400",
+    "title": "Portal",
+    "aliases": [
+      "포탈",
+      "포털"
+    ],
+    "tags": [
+      "퍼즐"
+    ],
+    "modes": {
+      "싱글": [
+        1
+      ]
+    },
+    "ui": true,
+    "sub": true,
+    "url": "https://store.steampowered.com/app/400/?l=english",
+    "date": "2026-12-16"
+  },
+  {
+    "id": "736260",
+    "title": "Baba Is You",
+    "aliases": [
+      "바바이즈유"
+    ],
+    "tags": [
+      "퍼즐"
+    ],
+    "modes": {
+      "싱글": [
+        1
+      ]
+    },
+    "ui": true,
+    "sub": false,
+    "url": "https://store.steampowered.com/app/736260/?l=english",
+    "date": "2026-12-16"
+  },
+  {
+    "id": "1426210",
+    "title": "It Takes Two",
+    "aliases": [
+      "잇테이크투"
+    ],
+    "tags": [
+      "플랫포머",
+      "어드벤처"
+    ],
+    "modes": {
+      "온라인": [
+        2
+      ],
+      "로컬": [
+        2
+      ]
+    },
+    "ui": true,
+    "sub": true,
+    "url": "https://store.steampowered.com/app/1426210/?l=english",
+    "date": "2026-12-16"
+  },
+  {
+    "id": "477160",
+    "title": "Human Fall Flat",
+    "aliases": [
+      "휴먼폴플랫"
+    ],
+    "tags": [
+      "퍼즐",
+      "플랫포머"
+    ],
+    "modes": {
+      "싱글": [
+        1
+      ],
+      "온라인": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "로컬": null
+    },
+    "ui": true,
+    "sub": true,
+    "url": "https://store.steampowered.com/app/477160/?l=english",
+    "date": "2026-12-16"
+  },
+  {
+    "id": "413150",
+    "title": "Stardew Valley",
+    "aliases": [
+      "스타듀밸리",
+      "스듀"
+    ],
+    "tags": [
+      "농장",
+      "시뮬레이션"
+    ],
+    "modes": {
+      "싱글": [
+        1
+      ],
+      "온라인": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "로컬": null
+    },
+    "ui": true,
+    "sub": false,
+    "url": "https://store.steampowered.com/app/413150/?l=english",
+    "date": "2026-12-16"
+  },
+  {
+    "id": "105600",
+    "title": "Terraria",
+    "aliases": [
+      "테라리아"
+    ],
+    "tags": [
+      "생존",
+      "어드벤처"
+    ],
+    "modes": {
+      "싱글": [
+        1
+      ],
+      "온라인": null
+    },
+    "ui": true,
+    "sub": false,
+    "url": "https://store.steampowered.com/app/105600/?l=english",
+    "date": "2026-12-16"
+  },
+  {
+    "id": "448510",
+    "title": "Overcooked",
+    "aliases": [
+      "오버쿡드",
+      "오버쿡드1"
+    ],
+    "tags": [
+      "요리"
+    ],
+    "modes": {
+      "싱글": [
+        1
+      ],
+      "로컬": [
+        2,
+        3,
+        4
+      ]
+    },
+    "ui": false,
+    "sub": false,
+    "url": "https://store.steampowered.com/app/448510/?l=english",
+    "date": "2026-12-16"
+  },
+  {
+    "id": "728880",
+    "title": "Overcooked! 2",
+    "aliases": [
+      "오버쿡드2"
+    ],
+    "tags": [
+      "요리"
+    ],
+    "modes": {
+      "싱글": [
+        1
+      ],
+      "온라인": [
+        2,
+        3,
+        4
+      ],
+      "로컬": [
+        2,
+        3,
+        4
+      ]
+    },
+    "ui": true,
+    "sub": true,
+    "url": "https://store.steampowered.com/app/728880/?l=english",
+    "date": "2026-12-16"
+  },
+  {
+    "id": "945360",
+    "title": "Among Us",
+    "aliases": [
+      "어몽어스"
+    ],
+    "tags": [
+      "추리",
+      "파티"
+    ],
+    "modes": {
+      "온라인": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "LAN": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ]
+    },
+    "ui": true,
+    "sub": false,
+    "url": "https://store.steampowered.com/app/945360/?l=english",
+    "date": "2026-12-16"
+  },
+  {
+    "id": "367520",
+    "title": "Hollow Knight",
+    "aliases": [
+      "할로우나이트"
+    ],
+    "tags": [
+      "액션",
+      "어드벤처"
+    ],
+    "modes": {
+      "싱글": [
+        1
+      ]
+    },
+    "ui": true,
+    "sub": true,
+    "url": "https://store.steampowered.com/app/367520/?l=english",
+    "date": "2026-12-16"
+  },
+  {
+    "id": "1145360",
+    "title": "Hades",
+    "aliases": [
+      "하데스"
+    ],
+    "tags": [
+      "액션",
+      "로그라이크"
+    ],
+    "modes": {
+      "싱글": [
+        1
+      ]
+    },
+    "ui": true,
+    "sub": true,
+    "url": "https://store.steampowered.com/app/1145360/?l=english",
+    "date": "2026-12-16"
+  },
+  {
+    "id": "588650",
+    "title": "Dead Cells",
+    "aliases": [
+      "데드셀"
+    ],
+    "tags": [
+      "액션",
+      "로그라이트"
+    ],
+    "modes": {
+      "싱글": [
+        1
+      ]
+    },
+    "ui": true,
+    "sub": true,
+    "url": "https://store.steampowered.com/app/588650/?l=english",
+    "date": "2026-12-16"
+  },
+  {
+    "id": "504230",
+    "title": "Celeste",
+    "aliases": [
+      "셀레스트"
+    ],
+    "tags": [
+      "플랫포머"
+    ],
+    "modes": {
+      "싱글": [
+        1
+      ]
+    },
+    "ui": false,
+    "sub": false,
+    "url": "https://store.steampowered.com/app/504230/?l=english",
+    "date": "2026-12-16"
+  },
+  {
+    "id": "646570",
+    "title": "Slay the Spire",
+    "aliases": [
+      "슬레이더스파이어",
+      "슬더스"
+    ],
+    "tags": [
+      "카드",
+      "전략"
+    ],
+    "modes": {
+      "싱글": [
+        1
+      ]
+    },
+    "ui": true,
+    "sub": false,
+    "url": "https://store.steampowered.com/app/646570/?l=english",
+    "date": "2026-12-16"
+  },
+  {
+    "id": "1794680",
+    "title": "Vampire Survivors",
+    "aliases": [
+      "뱀파이어서바이버즈",
+      "뱀서"
+    ],
+    "tags": [
+      "생존",
+      "액션"
+    ],
+    "modes": {
+      "싱글": [
+        1
+      ],
+      "로컬": [
+        2,
+        3,
+        4
+      ],
+      "온라인": null
+    },
+    "ui": true,
+    "sub": false,
+    "url": "https://store.steampowered.com/app/1794680/?l=english",
+    "date": "2026-12-16"
+  },
+  {
+    "id": "632360",
+    "title": "Risk of Rain 2",
+    "aliases": [
+      "리스크오브레인2"
+    ],
+    "tags": [
+      "액션",
+      "로그라이트"
+    ],
+    "modes": {
+      "싱글": [
+        1
+      ],
+      "온라인": [
+        2,
+        3,
+        4
+      ]
+    },
+    "ui": true,
+    "sub": false,
+    "url": "https://store.steampowered.com/app/632360/?l=english",
+    "date": "2026-12-16"
+  }
+]
