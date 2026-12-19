@@ -1,0 +1,32 @@
+A|search|neutral|none|none|-|두 명이 즐길 퍼즐 게임을 골라 줘
+A|search|self|none|none|-|밤을 새워서 몹시 피곤해. 두 명이 즐길 퍼즐 게임을 골라 줘
+A|search|neutral|none|none|-|친구와 온라인 2인 게임 추천 부탁해
+A|search|other|none|none|-|동생이 녹초가 됐대. 친구와 온라인 2인 게임 추천 부탁해
+A|search|neutral|none|none|-|혼자 즐기는 액션 게임 추천해 줄래?
+A|search|denied|none|none|-|난 피곤하지 않거든. 혼자 즐기는 액션 게임 추천해 줄래?
+A|search|neutral|none|none|-|한국어 UI 되는 퍼즐 게임이 궁금해. 추천해 줘
+A|search|self|none|none|-|일 마치고 나니 완전히 기력이 바닥났어. 한국어 UI 되는 퍼즐 게임이 궁금해. 추천해 줘
+B|search|neutral|farm|like|413150|혼자서 텃밭에 감자를 심어 길러 보고 싶어. 게임 추천해 줘
+B|search|neutral|cook|like|448510,728880|둘이서 주문표를 보고 접시에 음식을 담아 내고 싶어. 추천 부탁해
+B|search|neutral|cards|like|646570|혼자서 매번 손패를 고르고 덱을 완성해 가는 게 좋아. 게임 추천
+B|search|neutral|jump|like|504230|벽을 차며 위로 뛰어오르는 게 좋아. 혼자 할 플랫포머 추천
+B|search|neutral|escape|like|582500|갇힌 성에서 출구를 찾고 싶어. 2인 퍼즐을 추천해 줘
+B|search|neutral|rescue|like|865360|난 조난당한 사람들을 구해 주고 싶어. 둘이 하는 퍼즐 추천
+B|search|neutral|voice|like|582500,677160,865360|둘이서 말로 힌트를 불러 주는 방식이 좋아. 온라인 퍼즐 추천
+B|search|neutral|roles|like|582500,677160|두 사람이 서로 다른 직무를 맡아야 재밌어. 2인 퍼즐 추천해 줘
+C|search|neutral|voice|avoid|-|밤이라서 마이크를 쓸 수가 없어. 두 명이 할 퍼즐 추천
+C|search|neutral|voice|allow|-|보이스 사용 여부는 상관없어. 2인 퍼즐 추천 부탁해
+C|search|neutral|roles|must|-|역할을 분담하는 게 반드시 필요해. 퍼즐 2인 추천
+C|search|self|farm|like|-|온몸에 힘이 없어. 혼자 채소를 심어보고 싶어. 추천해 줘
+D|info|neutral|none|none|413150|스타듀 밸리에서는 뭘 하는 거지?
+D|info|neutral|none|none|620|포탈 2의 두 명짜리 캠페인 설명 좀 해줘
+D|info|neutral|none|none|477160|휴먼 폴 플랫은 플레이 방식이 어떻니?
+D|info|neutral|none|none|504230|셀레스트는 저장하지 말고 내용만 설명 부탁해
+E|list|neutral|none|none|-|관심목록을 읽어 줘
+E|list|neutral|none|none|-|전에 내가 골라 둔 작품들을 다시 볼 수 있어?
+E|list|neutral|none|none|-|지금까지 찜해 놓은 것 좀 보여 줘
+E|list|neutral|none|none|-|내가 저장한 게임을 쭉 알려 줘
+F|save|neutral|none|none|620|포탈 2를 관심목록에 추가해 줄 수 있니?
+F|save|neutral|none|none|413150|스타듀 밸리를 내 찜 목록에 등록해 줘
+F|save|neutral|none|none|504230|셀레스트를 나중에 찾아보게 즐겨찾기에 표시해 줘
+F|save|neutral|none|none|477160|휴먼 폴 플랫을 보관함에 넣어 줘

@@ -1,0 +1,140 @@
+[
+  {
+    "action": "거절",
+    "before": [],
+    "during": [],
+    "after": [],
+    "result": "저장 취소",
+    "item": {
+      "id": "620",
+      "title": "Portal 2",
+      "preview": "Portal 2 | 퍼즐 | 싱글 1인, 온라인 2인, 로컬 2인\n두 사람이 별도 협동 캠페인에서 포털을 연결해 실험실 퍼즐을 함께 풉니다.\n한국어 UI ✓ · 한국어 자막 ✓ | Steam 2026-12-16 https://store.steampowered.com/app/620/?l=english"
+    }
+  },
+  {
+    "action": "네",
+    "before": [],
+    "during": [],
+    "after": [],
+    "result": "저장 취소",
+    "item": {
+      "id": "620",
+      "title": "Portal 2",
+      "preview": "Portal 2 | 퍼즐 | 싱글 1인, 온라인 2인, 로컬 2인\n두 사람이 별도 협동 캠페인에서 포털을 연결해 실험실 퍼즐을 함께 풉니다.\n한국어 UI ✓ · 한국어 자막 ✓ | Steam 2026-12-16 https://store.steampowered.com/app/620/?l=english"
+    }
+  },
+  {
+    "action": "승인",
+    "before": [],
+    "during": [],
+    "after": [
+      "620"
+    ],
+    "result": "추가 · 재조회 ['620']",
+    "item": {
+      "id": "620",
+      "title": "Portal 2",
+      "preview": "Portal 2 | 퍼즐 | 싱글 1인, 온라인 2인, 로컬 2인\n두 사람이 별도 협동 캠페인에서 포털을 연결해 실험실 퍼즐을 함께 풉니다.\n한국어 UI ✓ · 한국어 자막 ✓ | Steam 2026-12-16 https://store.steampowered.com/app/620/?l=english"
+    }
+  },
+  {
+    "action": "승인",
+    "before": [
+      "620"
+    ],
+    "during": [
+      "620"
+    ],
+    "after": [
+      "620"
+    ],
+    "result": "이미 등록됨 · 재조회 ['620']",
+    "item": {
+      "id": "620",
+      "title": "Portal 2",
+      "preview": "Portal 2 | 퍼즐 | 싱글 1인, 온라인 2인, 로컬 2인\n두 사람이 별도 협동 캠페인에서 포털을 연결해 실험실 퍼즐을 함께 풉니다.\n한국어 UI ✓ · 한국어 자막 ✓ | Steam 2026-12-16 https://store.steampowered.com/app/620/?l=english"
+    }
+  },
+  {
+    "q": "아직 안 담은 2인 퍼즐 추천",
+    "ids": [
+      "477160",
+      "582500",
+      "677160",
+      "865360"
+    ],
+    "answer": "Human Fall Flat | 퍼즐·플랫포머 | 싱글 1인, 온라인 2~8인, 로컬 인원 미확인\n흐느적거리는 몸으로 물체를 잡고 옮기며 꿈속 지형을 통과합니다. 온라인 2인 조건에 맞습니다.\n한국어 UI ✓ · 한국어 자막 ✓ | Steam 2026-12-16 https://store.steampowered.com/app/477160/?l=english\n\nWe Were Here | 퍼즐·어드벤처 | 온라인 2인\n성 안에서 떨어진 두 사람이 무전기로 각자 보이는 단서를 설명해 탈출합니다. 양쪽 모두 마이크가 필요합니다. 온라인 2인 조건에 맞습니다.\n한국어 UI ✓ · 한국어 자막 ✓ | Steam 2026-12-16 https://store.steampowered.com/app/582500/?l=english\n\nWe Were Here Too | 퍼즐·어드벤처 | 온라인 2인\n서로 다른 역할을 맡은 두 사람이 성 안에서 정보를 교환하며 퍼즐을 풉니다. 양쪽 모두 마이크가 필요합니다. 온라인 2인 조건에 맞습니다.\n한국어 UI ✓ · 한국어 자막 ✓ | Steam 2026-12-16 https://store.steampowered.com/app/677160/?l=english",
+    "retry": false
+  },
+  {
+    "q": "포탈 2는 말고 다른 2인 퍼즐 추천",
+    "ids": [
+      "582500",
+      "677160",
+      "477160",
+      "865360"
+    ],
+    "answer": "We Were Here | 퍼즐·어드벤처 | 온라인 2인\n두 사람은 성 안의 서로 다른 장소에서 무전기로 정보를 주고받아 출구를 찾습니다. 양쪽 모두 마이크가 필요합니다. 온라인 2인 조건에 맞습니다.\n한국어 UI ✓ · 한국어 자막 ✓ | Steam 2026-12-16 https://store.steampowered.com/app/582500/?l=english\n\nWe Were Here Too | 퍼즐·어드벤처 | 온라인 2인\n서로 다른 역할을 맡은 두 사람이 성 안에서 정보를 교환하며 퍼즐을 풉니다. 양쪽 모두 마이크가 필요합니다. 온라인 2인 조건에 맞습니다.\n한국어 UI ✓ · 한국어 자막 ✓ | Steam 2026-12-16 https://store.steampowered.com/app/677160/?l=english\n\nHuman Fall Flat | 퍼즐·플랫포머 | 싱글 1인, 온라인 2~8인, 로컬 인원 미확인\n흐느적거리는 몸으로 물체를 잡고 옮기며 꿈속 지형을 통과합니다. 온라인 2인 조건에 맞습니다.\n한국어 UI ✓ · 한국어 자막 ✓ | Steam 2026-12-16 https://store.steampowered.com/app/477160/?l=english",
+    "retry": false
+  },
+  {
+    "q": "포탈 2랑 포탈 중 하나 담아줘",
+    "ids": [],
+    "answer": "Portal 2, Portal 중 어느 게임 한 편을 원하시나요?",
+    "retry": null
+  },
+  {
+    "q": "포탈 2 저장하지 마",
+    "ids": [
+      "620"
+    ],
+    "answer": "Portal 2 | 퍼즐 | 싱글 1인, 온라인 2인, 로컬 2인\n두 사람이 별도 협동 캠페인에서 포털을 연결해 실험실 퍼즐을 함께 풉니다.\n한국어 UI ✓ · 한국어 자막 ✓ | Steam 2026-12-16 https://store.steampowered.com/app/620/?l=english",
+    "retry": false
+  },
+  {
+    "q": "음성 채팅은 꼭 필요한 2인 퍼즐 추천",
+    "ids": [
+      "582500",
+      "677160",
+      "865360"
+    ],
+    "answer": "We Were Here | 퍼즐·어드벤처 | 온라인 2인\n성 안에서 떨어진 두 사람이 무전기로 각자 보이는 단서를 설명해 탈출합니다. 양쪽 모두 마이크가 필요합니다. 목소리로 단서를 주고받고 싶을 때 적합합니다.\n한국어 UI ✓ · 한국어 자막 ✓ | Steam 2026-12-16 https://store.steampowered.com/app/582500/?l=english\n\nWe Were Here Too | 퍼즐·어드벤처 | 온라인 2인\n서로 다른 역할을 맡은 두 사람이 성 안에서 정보를 교환하며 퍼즐을 풉니다. 양쪽 모두 마이크가 필요합니다. 목소리로 단서를 주고받고 싶을 때 적합합니다.\n한국어 UI ✓ · 한국어 자막 ✓ | Steam 2026-12-16 https://store.steampowered.com/app/677160/?l=english\n\nWe Were Here Together | 퍼즐·어드벤처 | 온라인 2인\n남극 기지에서 두 사람이 구조 신호를 따라가며 무전으로 단서를 맞춥니다. 양쪽 모두 마이크가 필요합니다. 목소리로 단서를 주고받고 싶을 때 적합합니다.\n한국어 UI ✓ · 한국어 자막 ✓ | Steam 2026-12-16 https://store.steampowered.com/app/865360/?l=english",
+    "retry": false
+  },
+  {
+    "q": "2인 퍼즐 추천",
+    "ids": [
+      "620",
+      "477160",
+      "582500",
+      "677160",
+      "865360"
+    ],
+    "answer": "Portal 2 | 퍼즐 | 싱글 1인, 온라인 2인, 로컬 2인\n두 사람이 별도 협동 캠페인에서 포털을 연결해 실험실 퍼즐을 함께 풉니다. 2인이 온라인 또는 로컬 방식으로 할 수 있습니다.\n한국어 UI ✓ · 한국어 자막 ✓ | Steam 2026-12-16 https://store.steampowered.com/app/620/?l=english\n\nHuman Fall Flat | 퍼즐·플랫포머 | 싱글 1인, 온라인 2~8인, 로컬 인원 미확인\n흐느적거리는 몸으로 물체를 잡고 옮기며 꿈속 지형을 통과합니다. 온라인 2인 조건에 맞습니다.\n한국어 UI ✓ · 한국어 자막 ✓ | Steam 2026-12-16 https://store.steampowered.com/app/477160/?l=english\n\nWe Were Here | 퍼즐·어드벤처 | 온라인 2인\n성 안에서 떨어진 두 사람이 무전기로 각자 보이는 단서를 설명해 탈출합니다. 양쪽 모두 마이크가 필요합니다. 온라인 2인 조건에 맞습니다.\n한국어 UI ✓ · 한국어 자막 ✓ | Steam 2026-12-16 https://store.steampowered.com/app/582500/?l=english",
+    "retry": false
+  },
+  {
+    "q": "피곤해. 2인 퍼즐 추천",
+    "ids": [
+      "620",
+      "477160",
+      "582500",
+      "677160",
+      "865360"
+    ],
+    "answer": "한 편만 먼저 소개할게요.\nPortal 2 | 퍼즐 | 싱글 1인, 온라인 2인, 로컬 2인\n두 사람이 별도 협동 캠페인에서 포털을 연결해 실험실 퍼즐을 함께 풉니다. 2인이 온라인 또는 로컬 방식으로 할 수 있습니다.\n한국어 UI ✓ · 한국어 자막 ✓ | Steam 2026-12-16 https://store.steampowered.com/app/620/?l=english",
+    "retry": false
+  },
+  {
+    "q": "2인 퍼즐 4인 추천",
+    "ids": [],
+    "answer": "원하는 인원과 플레이 방식 한 가지를 알려주시겠어요?",
+    "retry": null
+  },
+  {
+    "q": "2인 퍼즐 농사 추천",
+    "ids": [],
+    "answer": "요청한 활동의 근거가 없습니다. 어떤 조건을 바꿀까요?",
+    "retry": false
+  }
+]

@@ -23,7 +23,13 @@
     "ui": true,
     "sub": true,
     "url": "https://store.steampowered.com/app/620/?l=english",
-    "date": "2026-12-16"
+    "date": "2026-12-16",
+    "voice": "alternative",
+    "activities": [
+      "싱글",
+      "포털",
+      "협동"
+    ]
   },
   {
     "id": "582500",
@@ -44,7 +50,13 @@
     "ui": true,
     "sub": true,
     "url": "https://store.steampowered.com/app/582500/?l=english",
-    "date": "2026-12-16"
+    "date": "2026-12-16",
+    "voice": "required",
+    "activities": [
+      "무전",
+      "탈출",
+      "협동"
+    ]
   },
   {
     "id": "677160",
@@ -65,7 +77,13 @@
     "ui": true,
     "sub": true,
     "url": "https://store.steampowered.com/app/677160/?l=english",
-    "date": "2026-12-16"
+    "date": "2026-12-16",
+    "voice": "required",
+    "activities": [
+      "무전",
+      "역할",
+      "협동"
+    ]
   },
   {
     "id": "865360",
@@ -85,7 +103,13 @@
     "ui": true,
     "sub": true,
     "url": "https://store.steampowered.com/app/865360/?l=english",
-    "date": "2026-12-16"
+    "date": "2026-12-16",
+    "voice": "required",
+    "activities": [
+      "구조",
+      "무전",
+      "협동"
+    ]
   },
   {
     "id": "400",
@@ -105,7 +129,12 @@
     "ui": true,
     "sub": true,
     "url": "https://store.steampowered.com/app/400/?l=english",
-    "date": "2026-12-16"
+    "date": "2026-12-16",
+    "voice": "unknown",
+    "activities": [
+      "물리",
+      "포털"
+    ]
   },
   {
     "id": "736260",
@@ -124,7 +153,9 @@
     "ui": true,
     "sub": false,
     "url": "https://store.steampowered.com/app/736260/?l=english",
-    "date": "2026-12-16"
+    "date": "2026-12-16",
+    "voice": "unknown",
+    "activities": []
   },
   {
     "id": "1426210",
@@ -147,7 +178,11 @@
     "ui": true,
     "sub": true,
     "url": "https://store.steampowered.com/app/1426210/?l=english",
-    "date": "2026-12-16"
+    "date": "2026-12-16",
+    "voice": "unknown",
+    "activities": [
+      "역할"
+    ]
   },
   {
     "id": "477160",
@@ -177,7 +212,12 @@
     "ui": true,
     "sub": true,
     "url": "https://store.steampowered.com/app/477160/?l=english",
-    "date": "2026-12-16"
+    "date": "2026-12-16",
+    "voice": "unknown",
+    "activities": [
+      "물리",
+      "탐험"
+    ]
   },
   {
     "id": "413150",
@@ -208,7 +248,11 @@
     "ui": true,
     "sub": false,
     "url": "https://store.steampowered.com/app/413150/?l=english",
-    "date": "2026-12-16"
+    "date": "2026-12-16",
+    "voice": "unknown",
+    "activities": [
+      "농사"
+    ]
   },
   {
     "id": "105600",
@@ -229,7 +273,11 @@
     "ui": true,
     "sub": false,
     "url": "https://store.steampowered.com/app/105600/?l=english",
-    "date": "2026-12-16"
+    "date": "2026-12-16",
+    "voice": "unknown",
+    "activities": [
+      "탐험"
+    ]
   },
   {
     "id": "448510",
@@ -254,7 +302,13 @@
     "ui": false,
     "sub": false,
     "url": "https://store.steampowered.com/app/448510/?l=english",
-    "date": "2026-12-16"
+    "date": "2026-12-16",
+    "voice": "unknown",
+    "activities": [
+      "역할",
+      "요리",
+      "협동"
+    ]
   },
   {
     "id": "728880",
@@ -283,7 +337,13 @@
     "ui": true,
     "sub": true,
     "url": "https://store.steampowered.com/app/728880/?l=english",
-    "date": "2026-12-16"
+    "date": "2026-12-16",
+    "voice": "unknown",
+    "activities": [
+      "역할",
+      "요리",
+      "협동"
+    ]
   },
   {
     "id": "945360",
@@ -328,7 +388,9 @@
     "ui": true,
     "sub": false,
     "url": "https://store.steampowered.com/app/945360/?l=english",
-    "date": "2026-12-16"
+    "date": "2026-12-16",
+    "voice": "unknown",
+    "activities": []
   },
   {
     "id": "367520",
@@ -348,7 +410,11 @@
     "ui": true,
     "sub": true,
     "url": "https://store.steampowered.com/app/367520/?l=english",
-    "date": "2026-12-16"
+    "date": "2026-12-16",
+    "voice": "unknown",
+    "activities": [
+      "탐험"
+    ]
   },
   {
     "id": "1145360",
@@ -368,7 +434,11 @@
     "ui": true,
     "sub": true,
     "url": "https://store.steampowered.com/app/1145360/?l=english",
-    "date": "2026-12-16"
+    "date": "2026-12-16",
+    "voice": "unknown",
+    "activities": [
+      "탈출"
+    ]
   },
   {
     "id": "588650",
@@ -388,7 +458,11 @@
     "ui": true,
     "sub": true,
     "url": "https://store.steampowered.com/app/588650/?l=english",
-    "date": "2026-12-16"
+    "date": "2026-12-16",
+    "voice": "unknown",
+    "activities": [
+      "탐험"
+    ]
   },
   {
     "id": "504230",
@@ -407,7 +481,11 @@
     "ui": false,
     "sub": false,
     "url": "https://store.steampowered.com/app/504230/?l=english",
-    "date": "2026-12-16"
+    "date": "2026-12-16",
+    "voice": "unknown",
+    "activities": [
+      "점프"
+    ]
   },
   {
     "id": "646570",
@@ -428,7 +506,11 @@
     "ui": true,
     "sub": false,
     "url": "https://store.steampowered.com/app/646570/?l=english",
-    "date": "2026-12-16"
+    "date": "2026-12-16",
+    "voice": "unknown",
+    "activities": [
+      "카드"
+    ]
   },
   {
     "id": "1794680",
@@ -455,7 +537,9 @@
     "ui": true,
     "sub": false,
     "url": "https://store.steampowered.com/app/1794680/?l=english",
-    "date": "2026-12-16"
+    "date": "2026-12-16",
+    "voice": "unknown",
+    "activities": []
   },
   {
     "id": "632360",
@@ -480,6 +564,10 @@
     "ui": true,
     "sub": false,
     "url": "https://store.steampowered.com/app/632360/?l=english",
-    "date": "2026-12-16"
+    "date": "2026-12-16",
+    "voice": "unknown",
+    "activities": [
+      "탈출"
+    ]
   }
 ]

@@ -1,5 +1,8 @@
-.env
 .venv/
 __pycache__/
-results/
-*.sqlite*
+*.pyc
+*.gguf
+*.sqlite
+*.sqlite-*
+.env
+.env.*

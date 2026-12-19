@@ -1,0 +1,2774 @@
+[
+ {
+  "i": 1,
+  "q": "2인 퍼즐 추천",
+  "fields": {
+   "intent": "search",
+   "mood": "neutral",
+   "topic": "none",
+   "stance": "none"
+  },
+  "ids": [
+   "620",
+   "477160",
+   "582500"
+  ],
+  "answer": "Portal 2 | 퍼즐 | 싱글 1인, 온라인 2인, 로컬 2인\n두 사람이 별도 협동 캠페인에서 포털을 연결해 실험실 퍼즐을 함께 풉니다. 2인이 온라인 또는 로컬 방식으로 할 수 있습니다.\n한국어 UI ✓ · 한국어 자막 ✓ | Steam 2026-12-16 https://store.steampowered.com/app/620/?l=english\n\nHuman Fall Flat | 퍼즐·플랫포머 | 싱글 1인, 온라인 2~8인, 로컬 인원 미확인\n흐느적거리는 몸으로 물체를 잡고 옮기며 꿈속 지형을 통과합니다. 온라인 2인 조건에 맞습니다.\n한국어 UI ✓ · 한국어 자막 ✓ | Steam 2026-12-16 https://store.steampowered.com/app/477160/?l=english\n\nWe Were Here | 퍼즐·어드벤처 | 온라인 2인\n성 안에서 떨어진 두 사람이 무전기로 각자 보이는 단서를 설명해 탈출합니다. 양쪽 모두 마이크가 필요합니다. 온라인 2인 조건에 맞습니다.\n한국어 UI ✓ · 한국어 자막 ✓ | Steam 2026-12-16 https://store.steampowered.com/app/582500/?l=english",
+  "trace": [
+   {
+    "node": "supervisor",
+    "tool": "find_games",
+    "goals": []
+   },
+   {
+    "node": "documents",
+    "deep": false,
+    "candidates": [
+     "620",
+     "582500",
+     "677160",
+     "865360",
+     "477160"
+    ],
+    "backed": [
+     "620",
+     "477160",
+     "582500",
+     "677160",
+     "865360"
+    ]
+   }
+  ]
+ },
+ {
+  "i": 2,
+  "q": "피곤해. 2인 퍼즐 추천",
+  "fields": {
+   "intent": "search",
+   "mood": "self",
+   "topic": "none",
+   "stance": "none"
+  },
+  "ids": [
+   "620"
+  ],
+  "answer": "한 편만 먼저 소개할게요.\nPortal 2 | 퍼즐 | 싱글 1인, 온라인 2인, 로컬 2인\n두 사람이 별도 협동 캠페인에서 포털을 연결해 실험실 퍼즐을 함께 풉니다. 2인이 온라인 또는 로컬 방식으로 할 수 있습니다.\n한국어 UI ✓ · 한국어 자막 ✓ | Steam 2026-12-16 https://store.steampowered.com/app/620/?l=english",
+  "trace": [
+   {
+    "node": "supervisor",
+    "tool": "find_games",
+    "goals": []
+   },
+   {
+    "node": "documents",
+    "deep": false,
+    "candidates": [
+     "620",
+     "582500",
+     "677160",
+     "865360",
+     "477160"
+    ],
+    "backed": [
+     "620",
+     "477160",
+     "582500",
+     "677160",
+     "865360"
+    ]
+   }
+  ]
+ },
+ {
+  "i": 3,
+  "q": "혼자 할 전략 게임 추천",
+  "fields": {
+   "intent": "search",
+   "mood": "neutral",
+   "topic": "none",
+   "stance": "none"
+  },
+  "ids": [
+   "646570"
+  ],
+  "answer": "Slay the Spire | 카드·전략 | 싱글 1인\n전투 후 카드를 골라 덱을 만들고 다음 경로를 선택하며 탑을 오릅니다. 혼자 플레이할 수 있습니다.\n한국어 UI ✓ · 한국어 자막 미표시 | Steam 2026-12-16 https://store.steampowered.com/app/646570/?l=english",
+  "trace": [
+   {
+    "node": "supervisor",
+    "tool": "find_games",
+    "goals": []
+   },
+   {
+    "node": "documents",
+    "deep": false,
+    "candidates": [
+     "646570"
+    ],
+    "backed": [
+     "646570"
+    ]
+   }
+  ]
+ },
+ {
+  "i": 4,
+  "q": "지쳤어. 혼자 할 전략 게임 추천",
+  "fields": {
+   "intent": "search",
+   "mood": "self",
+   "topic": "none",
+   "stance": "none"
+  },
+  "ids": [
+   "646570"
+  ],
+  "answer": "Slay the Spire | 카드·전략 | 싱글 1인\n전투 후 카드를 골라 덱을 만들고 다음 경로를 선택하며 탑을 오릅니다. 혼자 플레이할 수 있습니다.\n한국어 UI ✓ · 한국어 자막 미표시 | Steam 2026-12-16 https://store.steampowered.com/app/646570/?l=english",
+  "trace": [
+   {
+    "node": "supervisor",
+    "tool": "find_games",
+    "goals": []
+   },
+   {
+    "node": "documents",
+    "deep": false,
+    "candidates": [
+     "646570"
+    ],
+    "backed": [
+     "646570"
+    ]
+   }
+  ]
+ },
+ {
+  "i": 5,
+  "q": "4인 온라인 게임 추천",
+  "fields": {
+   "intent": "search",
+   "mood": "neutral",
+   "topic": "none",
+   "stance": "none"
+  },
+  "ids": [
+   "413150",
+   "477160",
+   "632360"
+  ],
+  "answer": "Stardew Valley | 농장·시뮬레이션 | 싱글 1인, 온라인 2~8인, 로컬 인원 미확인\n물려받은 농장을 정리하고 작물을 기르며 마을 사람들과 관계를 맺습니다. 온라인 4인 조건에 맞습니다.\n한국어 UI ✓ · 한국어 자막 미표시 | Steam 2026-12-16 https://store.steampowered.com/app/413150/?l=english\n\nHuman Fall Flat | 퍼즐·플랫포머 | 싱글 1인, 온라인 2~8인, 로컬 인원 미확인\n흐느적거리는 몸으로 물체를 잡고 옮기며 꿈속 지형을 통과합니다. 온라인 4인 조건에 맞습니다.\n한국어 UI ✓ · 한국어 자막 ✓ | Steam 2026-12-16 https://store.steampowered.com/app/477160/?l=english\n\nRisk of Rain 2 | 액션·로그라이트 | 싱글 1인, 온라인 2~4인\n외계 행성에서 장비를 모으고 점점 강해지는 적을 상대하며 탈출을 시도합니다. 온라인 4인 조건에 맞습니다.\n한국어 UI ✓ · 한국어 자막 미표시 | Steam 2026-12-16 https://store.steampowered.com/app/632360/?l=english",
+  "trace": [
+   {
+    "node": "supervisor",
+    "tool": "find_games",
+    "goals": []
+   },
+   {
+    "node": "documents",
+    "deep": false,
+    "candidates": [
+     "477160",
+     "413150",
+     "728880",
+     "945360",
+     "632360"
+    ],
+    "backed": [
+     "413150",
+     "477160",
+     "632360",
+     "728880",
+     "945360"
+    ]
+   }
+  ]
+ },
+ {
+  "i": 6,
+  "q": "녹초야. 4인 온라인 게임 추천",
+  "fields": {
+   "intent": "search",
+   "mood": "self",
+   "topic": "none",
+   "stance": "none"
+  },
+  "ids": [
+   "413150"
+  ],
+  "answer": "한 편만 먼저 소개할게요.\nStardew Valley | 농장·시뮬레이션 | 싱글 1인, 온라인 2~8인, 로컬 인원 미확인\n물려받은 농장을 정리하고 작물을 기르며 마을 사람들과 관계를 맺습니다. 온라인 4인 조건에 맞습니다.\n한국어 UI ✓ · 한국어 자막 미표시 | Steam 2026-12-16 https://store.steampowered.com/app/413150/?l=english",
+  "trace": [
+   {
+    "node": "supervisor",
+    "tool": "find_games",
+    "goals": []
+   },
+   {
+    "node": "documents",
+    "deep": false,
+    "candidates": [
+     "477160",
+     "413150",
+     "728880",
+     "945360",
+     "632360"
+    ],
+    "backed": [
+     "413150",
+     "477160",
+     "632360",
+     "728880",
+     "945360"
+    ]
+   }
+  ]
+ },
+ {
+  "i": 7,
+  "q": "한국어 UI 지원 2인 게임 추천",
+  "fields": {
+   "intent": "search",
+   "mood": "neutral",
+   "topic": "none",
+   "stance": "none"
+  },
+  "ids": [
+   "620",
+   "728880",
+   "1426210"
+  ],
+  "answer": "Portal 2 | 퍼즐 | 싱글 1인, 온라인 2인, 로컬 2인\n두 사람이 별도 협동 캠페인에서 포털을 연결해 실험실 퍼즐을 함께 풉니다. 2인이 온라인 또는 로컬 방식으로 할 수 있습니다.\n한국어 UI ✓ · 한국어 자막 ✓ | Steam 2026-12-16 https://store.steampowered.com/app/620/?l=english\n\nOvercooked! 2 | 요리 | 싱글 1인, 온라인 2~4인, 로컬 2~4인\n동료에게 재료를 던져 전달하고 조리 순서를 맞춰 음식을 내놓습니다. 2인이 온라인 또는 로컬 방식으로 할 수 있습니다.\n한국어 UI ✓ · 한국어 자막 ✓ | Steam 2026-12-16 https://store.steampowered.com/app/728880/?l=english\n\nIt Takes Two | 플랫포머·어드벤처 | 온라인 2인, 로컬 2인\n인형이 된 부부를 한 명씩 맡아 서로 다른 능력을 조합해 장애물을 넘습니다. 2인이 온라인 또는 로컬 방식으로 할 수 있습니다.\n한국어 UI ✓ · 한국어 자막 ✓ | Steam 2026-12-16 https://store.steampowered.com/app/1426210/?l=english",
+  "trace": [
+   {
+    "node": "supervisor",
+    "tool": "find_games",
+    "goals": []
+   },
+   {
+    "node": "documents",
+    "deep": false,
+    "candidates": [
+     "620",
+     "582500",
+     "677160",
+     "865360",
+     "1426210",
+     "477160",
+     "413150",
+     "728880",
+     "1794680",
+     "632360"
+    ],
+    "backed": [
+     "620",
+     "728880",
+     "1426210",
+     "413150",
+     "477160",
+     "582500",
+     "632360",
+     "677160",
+     "865360",
+     "1794680"
+    ]
+   }
+  ]
+ },
+ {
+  "i": 8,
+  "q": "피곤해. 한국어 UI 지원 2인 게임 추천",
+  "fields": {
+   "intent": "search",
+   "mood": "self",
+   "topic": "none",
+   "stance": "none"
+  },
+  "ids": [
+   "620"
+  ],
+  "answer": "한 편만 먼저 소개할게요.\nPortal 2 | 퍼즐 | 싱글 1인, 온라인 2인, 로컬 2인\n두 사람이 별도 협동 캠페인에서 포털을 연결해 실험실 퍼즐을 함께 풉니다. 2인이 온라인 또는 로컬 방식으로 할 수 있습니다.\n한국어 UI ✓ · 한국어 자막 ✓ | Steam 2026-12-16 https://store.steampowered.com/app/620/?l=english",
+  "trace": [
+   {
+    "node": "supervisor",
+    "tool": "find_games",
+    "goals": []
+   },
+   {
+    "node": "documents",
+    "deep": false,
+    "candidates": [
+     "620",
+     "582500",
+     "677160",
+     "865360",
+     "1426210",
+     "477160",
+     "413150",
+     "728880",
+     "1794680",
+     "632360"
+    ],
+    "backed": [
+     "620",
+     "728880",
+     "1426210",
+     "413150",
+     "477160",
+     "582500",
+     "632360",
+     "677160",
+     "865360",
+     "1794680"
+    ]
+   }
+  ]
+ },
+ {
+  "i": 9,
+  "q": "포탈 2는 어떤 게임이야?",
+  "fields": {
+   "intent": "info",
+   "mood": "neutral",
+   "topic": "none",
+   "stance": "none"
+  },
+  "ids": [
+   "620"
+  ],
+  "answer": "Portal 2 | 퍼즐 | 싱글 1인, 온라인 2인, 로컬 2인\n협동 모드는 두 사람을 위한 별도 이야기와 실험실로 구성됩니다.\n한국어 UI ✓ · 한국어 자막 ✓ | Steam 2026-12-16 https://store.steampowered.com/app/620/?l=english",
+  "trace": [
+   {
+    "node": "supervisor",
+    "tool": "get_game",
+    "goals": []
+   },
+   {
+    "node": "documents",
+    "deep": false,
+    "candidates": [
+     "620"
+    ],
+    "backed": [
+     "620"
+    ]
+   }
+  ]
+ },
+ {
+  "i": 10,
+  "q": "관심목록 조회",
+  "fields": {
+   "intent": "list",
+   "mood": "neutral",
+   "topic": "none",
+   "stance": "none"
+  },
+  "ids": [],
+  "answer": "관심목록 비어 있음",
+  "trace": [
+   {
+    "node": "supervisor",
+    "tool": "wishlist",
+    "goals": []
+   }
+  ]
+ },
+ {
+  "i": 11,
+  "q": "씨앗을 심고 수확하는 게 좋아. 혼자 할 게임 추천",
+  "fields": {
+   "intent": "search",
+   "mood": "neutral",
+   "topic": "farm",
+   "stance": "like"
+  },
+  "ids": [
+   "413150"
+  ],
+  "answer": "Stardew Valley | 농장·시뮬레이션 | 싱글 1인, 온라인 2~8인, 로컬 인원 미확인\n물려받은 농장을 정리하고 작물을 기르며 마을 사람들과 관계를 맺습니다. 관련 활동 · 농사\n한국어 UI ✓ · 한국어 자막 미표시 | Steam 2026-12-16 https://store.steampowered.com/app/413150/?l=english",
+  "trace": [
+   {
+    "node": "supervisor",
+    "tool": "find_games",
+    "goals": [
+     "농사"
+    ]
+   },
+   {
+    "node": "documents",
+    "deep": false,
+    "candidates": [
+     "620",
+     "400",
+     "736260",
+     "477160",
+     "413150",
+     "105600",
+     "448510",
+     "728880",
+     "367520",
+     "1145360",
+     "588650",
+     "504230",
+     "646570",
+     "1794680",
+     "632360"
+    ],
+    "backed": [
+     "413150"
+    ]
+   },
+   {
+    "node": "supervisor",
+    "action": "expand_passages"
+   },
+   {
+    "node": "documents",
+    "deep": true,
+    "candidates": [
+     "620",
+     "400",
+     "736260",
+     "477160",
+     "413150",
+     "105600",
+     "448510",
+     "728880",
+     "367520",
+     "1145360",
+     "588650",
+     "504230",
+     "646570",
+     "1794680",
+     "632360"
+    ],
+    "backed": [
+     "413150"
+    ]
+   }
+  ]
+ },
+ {
+  "i": 12,
+  "q": "재료를 썰고 손님에게 음식을 내고 싶어. 2인 게임 추천",
+  "fields": {
+   "intent": "search",
+   "mood": "neutral",
+   "topic": "cook",
+   "stance": "like"
+  },
+  "ids": [
+   "728880",
+   "448510"
+  ],
+  "answer": "Overcooked! 2 | 요리 | 싱글 1인, 온라인 2~4인, 로컬 2~4인\n동료에게 재료를 던져 주방을 오가는 동선을 줄일 수 있습니다. 관련 활동 · 요리\n한국어 UI ✓ · 한국어 자막 ✓ | Steam 2026-12-16 https://store.steampowered.com/app/728880/?l=english\n\nOvercooked | 요리 | 싱글 1인, 로컬 2~4인\n동료와 손질, 조리, 서빙을 분담해 주문을 시간 안에 처리합니다. 관련 활동 · 요리\n한국어 UI 미표시 · 한국어 자막 미표시 | Steam 2026-12-16 https://store.steampowered.com/app/448510/?l=english",
+  "trace": [
+   {
+    "node": "supervisor",
+    "tool": "find_games",
+    "goals": [
+     "요리"
+    ]
+   },
+   {
+    "node": "documents",
+    "deep": false,
+    "candidates": [
+     "620",
+     "582500",
+     "677160",
+     "865360",
+     "1426210",
+     "477160",
+     "413150",
+     "448510",
+     "728880",
+     "1794680",
+     "632360"
+    ],
+    "backed": [
+     "728880",
+     "448510"
+    ]
+   },
+   {
+    "node": "supervisor",
+    "action": "expand_passages"
+   },
+   {
+    "node": "documents",
+    "deep": true,
+    "candidates": [
+     "620",
+     "582500",
+     "677160",
+     "865360",
+     "1426210",
+     "477160",
+     "413150",
+     "448510",
+     "728880",
+     "1794680",
+     "632360"
+    ],
+    "backed": [
+     "728880",
+     "448510"
+    ]
+   }
+  ]
+ },
+ {
+  "i": 13,
+  "q": "각자 다른 임무를 맡는 게 좋아. 2인 퍼즐 추천",
+  "fields": {
+   "intent": "search",
+   "mood": "neutral",
+   "topic": "roles",
+   "stance": "like"
+  },
+  "ids": [
+   "582500",
+   "677160"
+  ],
+  "answer": "We Were Here | 퍼즐·어드벤처 | 온라인 2인\n한 사람은 좁은 구역에 남고 상대는 성을 돌아다니는 서로 다른 역할로 단서를 공유합니다. 양쪽 모두 마이크가 필요합니다. 각자 다른 일을 맡고 싶을 때 적합합니다.\n한국어 UI ✓ · 한국어 자막 ✓ | Steam 2026-12-16 https://store.steampowered.com/app/582500/?l=english\n보충 근거 · 2026-12-19 https://store.steampowered.com/app/582500/?l=english\n\nWe Were Here Too | 퍼즐·어드벤처 | 온라인 2인\n서로 다른 역할을 맡은 두 사람이 성 안에서 정보를 교환하며 퍼즐을 풉니다. 양쪽 모두 마이크가 필요합니다. 각자 다른 일을 맡고 싶을 때 적합합니다.\n한국어 UI ✓ · 한국어 자막 ✓ | Steam 2026-12-16 https://store.steampowered.com/app/677160/?l=english",
+  "trace": [
+   {
+    "node": "supervisor",
+    "tool": "find_games",
+    "goals": [
+     "역할"
+    ]
+   },
+   {
+    "node": "documents",
+    "deep": false,
+    "candidates": [
+     "620",
+     "582500",
+     "677160",
+     "865360",
+     "477160"
+    ],
+    "backed": [
+     "677160"
+    ]
+   },
+   {
+    "node": "supervisor",
+    "action": "expand_passages"
+   },
+   {
+    "node": "documents",
+    "deep": true,
+    "candidates": [
+     "620",
+     "582500",
+     "677160",
+     "865360",
+     "477160"
+    ],
+    "backed": [
+     "582500",
+     "677160"
+    ]
+   }
+  ]
+ },
+ {
+  "i": 14,
+  "q": "조난자를 구하고 싶어. 2인 퍼즐 추천",
+  "fields": {
+   "intent": "search",
+   "mood": "neutral",
+   "topic": "rescue",
+   "stance": "like"
+  },
+  "ids": [
+   "865360"
+  ],
+  "answer": "We Were Here Together | 퍼즐·어드벤처 | 온라인 2인\n두 대원이 남극 기지에서 조난 신호를 받고 구조에 나서며 함께 퍼즐을 풉니다. 양쪽 모두 마이크가 필요합니다. 구조 임무를 함께 하고 싶을 때 적합합니다.\n한국어 UI ✓ · 한국어 자막 ✓ | Steam 2026-12-16 https://store.steampowered.com/app/865360/?l=english",
+  "trace": [
+   {
+    "node": "supervisor",
+    "tool": "find_games",
+    "goals": [
+     "구조"
+    ]
+   },
+   {
+    "node": "documents",
+    "deep": false,
+    "candidates": [
+     "620",
+     "582500",
+     "677160",
+     "865360",
+     "477160"
+    ],
+    "backed": [
+     "865360"
+    ]
+   },
+   {
+    "node": "supervisor",
+    "action": "expand_passages"
+   },
+   {
+    "node": "documents",
+    "deep": true,
+    "candidates": [
+     "620",
+     "582500",
+     "677160",
+     "865360",
+     "477160"
+    ],
+    "backed": [
+     "865360"
+    ]
+   }
+  ]
+ },
+ {
+  "i": 15,
+  "q": "갇힌 방에서 나가는 게 좋아. 2인 퍼즐 추천",
+  "fields": {
+   "intent": "search",
+   "mood": "neutral",
+   "topic": "escape",
+   "stance": "like"
+  },
+  "ids": [
+   "582500"
+  ],
+  "answer": "We Were Here | 퍼즐·어드벤처 | 온라인 2인\n두 사람은 성 안의 서로 다른 장소에서 무전기로 정보를 주고받아 출구를 찾습니다. 양쪽 모두 마이크가 필요합니다. 관련 활동 · 탈출\n한국어 UI ✓ · 한국어 자막 ✓ | Steam 2026-12-16 https://store.steampowered.com/app/582500/?l=english",
+  "trace": [
+   {
+    "node": "supervisor",
+    "tool": "find_games",
+    "goals": [
+     "탈출"
+    ]
+   },
+   {
+    "node": "documents",
+    "deep": false,
+    "candidates": [
+     "620",
+     "582500",
+     "677160",
+     "865360",
+     "477160"
+    ],
+    "backed": [
+     "582500"
+    ]
+   },
+   {
+    "node": "supervisor",
+    "action": "expand_passages"
+   },
+   {
+    "node": "documents",
+    "deep": true,
+    "candidates": [
+     "620",
+     "582500",
+     "677160",
+     "865360",
+     "477160"
+    ],
+    "backed": [
+     "582500"
+    ]
+   }
+  ]
+ },
+ {
+  "i": 16,
+  "q": "미지의 세계를 돌아다니고 싶어. 혼자 할 게임 추천",
+  "fields": {
+   "intent": "search",
+   "mood": "neutral",
+   "topic": "explore",
+   "stance": "like"
+  },
+  "ids": [
+   "105600",
+   "367520",
+   "588650"
+  ],
+  "answer": "Terraria | 생존·어드벤처 | 싱글 1인, 온라인 인원 미확인\n지하를 파서 자원을 모으고 건물을 짓고 적과 싸우며 세계를 탐험합니다. 관련 활동 · 탐험\n한국어 UI ✓ · 한국어 자막 미표시 | Steam 2026-12-16 https://store.steampowered.com/app/105600/?l=english\n\nHollow Knight | 액션·어드벤처 | 싱글 1인\n폐허가 된 곤충 왕국을 탐험하고 적과 싸워 새로운 통로를 발견합니다. 관련 활동 · 탐험\n한국어 UI ✓ · 한국어 자막 ✓ | Steam 2026-12-16 https://store.steampowered.com/app/367520/?l=english\n\nDead Cells | 액션·로그라이트 | 싱글 1인\n매번 달라지는 성을 탐색하며 무기를 바꾸고 적의 공격을 피합니다. 관련 활동 · 탐험\n한국어 UI ✓ · 한국어 자막 ✓ | Steam 2026-12-16 https://store.steampowered.com/app/588650/?l=english",
+  "trace": [
+   {
+    "node": "supervisor",
+    "tool": "find_games",
+    "goals": [
+     "탐험"
+    ]
+   },
+   {
+    "node": "documents",
+    "deep": false,
+    "candidates": [
+     "620",
+     "400",
+     "736260",
+     "477160",
+     "413150",
+     "105600",
+     "448510",
+     "728880",
+     "367520",
+     "1145360",
+     "588650",
+     "504230",
+     "646570",
+     "1794680",
+     "632360"
+    ],
+    "backed": [
+     "105600",
+     "367520",
+     "588650",
+     "620"
+    ]
+   }
+  ]
+ },
+ {
+  "i": 17,
+  "q": "서로 말로 단서를 주고받고 싶어. 2인 퍼즐 추천",
+  "fields": {
+   "intent": "search",
+   "mood": "neutral",
+   "topic": "voice",
+   "stance": "like"
+  },
+  "ids": [
+   "582500",
+   "865360",
+   "677160"
+  ],
+  "answer": "We Were Here | 퍼즐·어드벤처 | 온라인 2인\n성 안에서 떨어진 두 사람이 무전기로 각자 보이는 단서를 설명해 탈출합니다. 양쪽 모두 마이크가 필요합니다. 목소리로 단서를 주고받고 싶을 때 적합합니다.\n한국어 UI ✓ · 한국어 자막 ✓ | Steam 2026-12-16 https://store.steampowered.com/app/582500/?l=english\n\nWe Were Here Together | 퍼즐·어드벤처 | 온라인 2인\n남극 기지에서 두 사람이 구조 신호를 따라가며 무전으로 단서를 맞춥니다. 양쪽 모두 마이크가 필요합니다. 목소리로 단서를 주고받고 싶을 때 적합합니다.\n한국어 UI ✓ · 한국어 자막 ✓ | Steam 2026-12-16 https://store.steampowered.com/app/865360/?l=english\n\nWe Were Here Too | 퍼즐·어드벤처 | 온라인 2인\n서로 다른 역할을 맡은 두 사람이 성 안에서 정보를 교환하며 퍼즐을 풉니다. 양쪽 모두 마이크가 필요합니다. 목소리로 단서를 주고받고 싶을 때 적합합니다.\n한국어 UI ✓ · 한국어 자막 ✓ | Steam 2026-12-16 https://store.steampowered.com/app/677160/?l=english",
+  "trace": [
+   {
+    "node": "supervisor",
+    "tool": "find_games",
+    "goals": [
+     "무전"
+    ]
+   },
+   {
+    "node": "documents",
+    "deep": false,
+    "candidates": [
+     "620",
+     "582500",
+     "677160",
+     "865360",
+     "477160"
+    ],
+    "backed": [
+     "582500",
+     "865360",
+     "677160"
+    ]
+   }
+  ]
+ },
+ {
+  "i": 18,
+  "q": "몸의 무게로 사물을 밀고 싶어. 2인 퍼즐 추천",
+  "fields": {
+   "intent": "search",
+   "mood": "neutral",
+   "topic": "physics",
+   "stance": "like"
+  },
+  "ids": [
+   "477160"
+  ],
+  "answer": "Human Fall Flat | 퍼즐·플랫포머 | 싱글 1인, 온라인 2~8인, 로컬 인원 미확인\n물리 법칙에 따라 움직이는 캐릭터로 발판과 장애물을 넘어 여러 경로를 탐색합니다. 물리 작용을 활용하는 퍼즐입니다.\n한국어 UI ✓ · 한국어 자막 ✓ | Steam 2026-12-16 https://store.steampowered.com/app/477160/?l=english",
+  "trace": [
+   {
+    "node": "supervisor",
+    "tool": "find_games",
+    "goals": [
+     "물리"
+    ]
+   },
+   {
+    "node": "documents",
+    "deep": false,
+    "candidates": [
+     "620",
+     "582500",
+     "677160",
+     "865360",
+     "477160"
+    ],
+    "backed": [
+     "477160"
+    ]
+   },
+   {
+    "node": "supervisor",
+    "action": "expand_passages"
+   },
+   {
+    "node": "documents",
+    "deep": true,
+    "candidates": [
+     "620",
+     "582500",
+     "677160",
+     "865360",
+     "477160"
+    ],
+    "backed": [
+     "477160"
+    ]
+   }
+  ]
+ },
+ {
+  "i": 19,
+  "q": "뛰어올라 장애물을 넘고 싶어. 혼자 할 게임 추천",
+  "fields": {
+   "intent": "search",
+   "mood": "neutral",
+   "topic": "jump",
+   "stance": "like"
+  },
+  "ids": [
+   "504230"
+  ],
+  "answer": "Celeste | 플랫포머 | 싱글 1인\n점프와 공중 대시, 벽타기로 가시를 피해 산 정상에 도전합니다. 관련 활동 · 점프\n한국어 UI 미표시 · 한국어 자막 미표시 | Steam 2026-12-16 https://store.steampowered.com/app/504230/?l=english",
+  "trace": [
+   {
+    "node": "supervisor",
+    "tool": "find_games",
+    "goals": [
+     "점프"
+    ]
+   },
+   {
+    "node": "documents",
+    "deep": false,
+    "candidates": [
+     "620",
+     "400",
+     "736260",
+     "477160",
+     "413150",
+     "105600",
+     "448510",
+     "728880",
+     "367520",
+     "1145360",
+     "588650",
+     "504230",
+     "646570",
+     "1794680",
+     "632360"
+    ],
+    "backed": [
+     "504230"
+    ]
+   },
+   {
+    "node": "supervisor",
+    "action": "expand_passages"
+   },
+   {
+    "node": "documents",
+    "deep": true,
+    "candidates": [
+     "620",
+     "400",
+     "736260",
+     "477160",
+     "413150",
+     "105600",
+     "448510",
+     "728880",
+     "367520",
+     "1145360",
+     "588650",
+     "504230",
+     "646570",
+     "1794680",
+     "632360"
+    ],
+    "backed": [
+     "504230"
+    ]
+   }
+  ]
+ },
+ {
+  "i": 20,
+  "q": "패를 모아 덱을 짜고 싶어. 전략 게임 추천",
+  "fields": {
+   "intent": "search",
+   "mood": "neutral",
+   "topic": "cards",
+   "stance": "like"
+  },
+  "ids": [
+   "646570"
+  ],
+  "answer": "Slay the Spire | 카드·전략 | 싱글 1인\n전투 후 카드를 골라 덱을 만들고 다음 경로를 선택하며 탑을 오릅니다. 관련 활동 · 카드\n한국어 UI ✓ · 한국어 자막 미표시 | Steam 2026-12-16 https://store.steampowered.com/app/646570/?l=english",
+  "trace": [
+   {
+    "node": "supervisor",
+    "tool": "find_games",
+    "goals": [
+     "카드"
+    ]
+   },
+   {
+    "node": "documents",
+    "deep": false,
+    "candidates": [
+     "646570"
+    ],
+    "backed": [
+     "646570"
+    ]
+   }
+  ]
+ },
+ {
+  "i": 21,
+  "q": "피곤하지 않아. 2인 퍼즐 추천",
+  "fields": {
+   "intent": "search",
+   "mood": "denied",
+   "topic": "none",
+   "stance": "none"
+  },
+  "ids": [
+   "620",
+   "477160",
+   "582500"
+  ],
+  "answer": "Portal 2 | 퍼즐 | 싱글 1인, 온라인 2인, 로컬 2인\n두 사람이 별도 협동 캠페인에서 포털을 연결해 실험실 퍼즐을 함께 풉니다. 2인이 온라인 또는 로컬 방식으로 할 수 있습니다.\n한국어 UI ✓ · 한국어 자막 ✓ | Steam 2026-12-16 https://store.steampowered.com/app/620/?l=english\n\nHuman Fall Flat | 퍼즐·플랫포머 | 싱글 1인, 온라인 2~8인, 로컬 인원 미확인\n흐느적거리는 몸으로 물체를 잡고 옮기며 꿈속 지형을 통과합니다. 온라인 2인 조건에 맞습니다.\n한국어 UI ✓ · 한국어 자막 ✓ | Steam 2026-12-16 https://store.steampowered.com/app/477160/?l=english\n\nWe Were Here | 퍼즐·어드벤처 | 온라인 2인\n성 안에서 떨어진 두 사람이 무전기로 각자 보이는 단서를 설명해 탈출합니다. 양쪽 모두 마이크가 필요합니다. 온라인 2인 조건에 맞습니다.\n한국어 UI ✓ · 한국어 자막 ✓ | Steam 2026-12-16 https://store.steampowered.com/app/582500/?l=english",
+  "trace": [
+   {
+    "node": "supervisor",
+    "tool": "find_games",
+    "goals": []
+   },
+   {
+    "node": "documents",
+    "deep": false,
+    "candidates": [
+     "620",
+     "582500",
+     "677160",
+     "865360",
+     "477160"
+    ],
+    "backed": [
+     "620",
+     "477160",
+     "582500",
+     "677160",
+     "865360"
+    ]
+   }
+  ]
+ },
+ {
+  "i": 22,
+  "q": "피곤한 건 친구고 나는 괜찮아. 2인 퍼즐 추천",
+  "fields": {
+   "intent": "search",
+   "mood": "other",
+   "topic": "none",
+   "stance": "none"
+  },
+  "ids": [
+   "620",
+   "477160",
+   "582500"
+  ],
+  "answer": "Portal 2 | 퍼즐 | 싱글 1인, 온라인 2인, 로컬 2인\n두 사람이 별도 협동 캠페인에서 포털을 연결해 실험실 퍼즐을 함께 풉니다. 2인이 온라인 또는 로컬 방식으로 할 수 있습니다.\n한국어 UI ✓ · 한국어 자막 ✓ | Steam 2026-12-16 https://store.steampowered.com/app/620/?l=english\n\nHuman Fall Flat | 퍼즐·플랫포머 | 싱글 1인, 온라인 2~8인, 로컬 인원 미확인\n흐느적거리는 몸으로 물체를 잡고 옮기며 꿈속 지형을 통과합니다. 온라인 2인 조건에 맞습니다.\n한국어 UI ✓ · 한국어 자막 ✓ | Steam 2026-12-16 https://store.steampowered.com/app/477160/?l=english\n\nWe Were Here | 퍼즐·어드벤처 | 온라인 2인\n성 안에서 떨어진 두 사람이 무전기로 각자 보이는 단서를 설명해 탈출합니다. 양쪽 모두 마이크가 필요합니다. 온라인 2인 조건에 맞습니다.\n한국어 UI ✓ · 한국어 자막 ✓ | Steam 2026-12-16 https://store.steampowered.com/app/582500/?l=english",
+  "trace": [
+   {
+    "node": "supervisor",
+    "tool": "find_games",
+    "goals": []
+   },
+   {
+    "node": "documents",
+    "deep": false,
+    "candidates": [
+     "620",
+     "582500",
+     "677160",
+     "865360",
+     "477160"
+    ],
+    "backed": [
+     "620",
+     "477160",
+     "582500",
+     "677160",
+     "865360"
+    ]
+   }
+  ]
+ },
+ {
+  "i": 23,
+  "q": "친구가 피곤하대. 2인 퍼즐 추천",
+  "fields": {
+   "intent": "search",
+   "mood": "other",
+   "topic": "none",
+   "stance": "none"
+  },
+  "ids": [
+   "620",
+   "477160",
+   "582500"
+  ],
+  "answer": "Portal 2 | 퍼즐 | 싱글 1인, 온라인 2인, 로컬 2인\n두 사람이 별도 협동 캠페인에서 포털을 연결해 실험실 퍼즐을 함께 풉니다. 2인이 온라인 또는 로컬 방식으로 할 수 있습니다.\n한국어 UI ✓ · 한국어 자막 ✓ | Steam 2026-12-16 https://store.steampowered.com/app/620/?l=english\n\nHuman Fall Flat | 퍼즐·플랫포머 | 싱글 1인, 온라인 2~8인, 로컬 인원 미확인\n흐느적거리는 몸으로 물체를 잡고 옮기며 꿈속 지형을 통과합니다. 온라인 2인 조건에 맞습니다.\n한국어 UI ✓ · 한국어 자막 ✓ | Steam 2026-12-16 https://store.steampowered.com/app/477160/?l=english\n\nWe Were Here | 퍼즐·어드벤처 | 온라인 2인\n성 안에서 떨어진 두 사람이 무전기로 각자 보이는 단서를 설명해 탈출합니다. 양쪽 모두 마이크가 필요합니다. 온라인 2인 조건에 맞습니다.\n한국어 UI ✓ · 한국어 자막 ✓ | Steam 2026-12-16 https://store.steampowered.com/app/582500/?l=english",
+  "trace": [
+   {
+    "node": "supervisor",
+    "tool": "find_games",
+    "goals": []
+   },
+   {
+    "node": "documents",
+    "deep": false,
+    "candidates": [
+     "620",
+     "582500",
+     "677160",
+     "865360",
+     "477160"
+    ],
+    "backed": [
+     "620",
+     "477160",
+     "582500",
+     "677160",
+     "865360"
+    ]
+   }
+  ]
+ },
+ {
+  "i": 24,
+  "q": "난 안 피곤해. 4인 온라인 게임 추천",
+  "fields": {
+   "intent": "search",
+   "mood": "denied",
+   "topic": "none",
+   "stance": "none"
+  },
+  "ids": [
+   "413150",
+   "477160",
+   "632360"
+  ],
+  "answer": "Stardew Valley | 농장·시뮬레이션 | 싱글 1인, 온라인 2~8인, 로컬 인원 미확인\n물려받은 농장을 정리하고 작물을 기르며 마을 사람들과 관계를 맺습니다. 온라인 4인 조건에 맞습니다.\n한국어 UI ✓ · 한국어 자막 미표시 | Steam 2026-12-16 https://store.steampowered.com/app/413150/?l=english\n\nHuman Fall Flat | 퍼즐·플랫포머 | 싱글 1인, 온라인 2~8인, 로컬 인원 미확인\n흐느적거리는 몸으로 물체를 잡고 옮기며 꿈속 지형을 통과합니다. 온라인 4인 조건에 맞습니다.\n한국어 UI ✓ · 한국어 자막 ✓ | Steam 2026-12-16 https://store.steampowered.com/app/477160/?l=english\n\nRisk of Rain 2 | 액션·로그라이트 | 싱글 1인, 온라인 2~4인\n외계 행성에서 장비를 모으고 점점 강해지는 적을 상대하며 탈출을 시도합니다. 온라인 4인 조건에 맞습니다.\n한국어 UI ✓ · 한국어 자막 미표시 | Steam 2026-12-16 https://store.steampowered.com/app/632360/?l=english",
+  "trace": [
+   {
+    "node": "supervisor",
+    "tool": "find_games",
+    "goals": []
+   },
+   {
+    "node": "documents",
+    "deep": false,
+    "candidates": [
+     "477160",
+     "413150",
+     "728880",
+     "945360",
+     "632360"
+    ],
+    "backed": [
+     "413150",
+     "477160",
+     "632360",
+     "728880",
+     "945360"
+    ]
+   }
+  ]
+ },
+ {
+  "i": 25,
+  "q": "동생은 지쳤어. 혼자 할 전략 게임 추천",
+  "fields": {
+   "intent": "search",
+   "mood": "other",
+   "topic": "none",
+   "stance": "none"
+  },
+  "ids": [
+   "646570"
+  ],
+  "answer": "Slay the Spire | 카드·전략 | 싱글 1인\n전투 후 카드를 골라 덱을 만들고 다음 경로를 선택하며 탑을 오릅니다. 혼자 플레이할 수 있습니다.\n한국어 UI ✓ · 한국어 자막 미표시 | Steam 2026-12-16 https://store.steampowered.com/app/646570/?l=english",
+  "trace": [
+   {
+    "node": "supervisor",
+    "tool": "find_games",
+    "goals": []
+   },
+   {
+    "node": "documents",
+    "deep": false,
+    "candidates": [
+     "646570"
+    ],
+    "backed": [
+     "646570"
+    ]
+   }
+  ]
+ },
+ {
+  "i": 26,
+  "q": "오늘 진짜 방전됐어. 2인 퍼즐 추천",
+  "fields": {
+   "intent": "search",
+   "mood": "self",
+   "topic": "none",
+   "stance": "none"
+  },
+  "ids": [
+   "620"
+  ],
+  "answer": "한 편만 먼저 소개할게요.\nPortal 2 | 퍼즐 | 싱글 1인, 온라인 2인, 로컬 2인\n두 사람이 별도 협동 캠페인에서 포털을 연결해 실험실 퍼즐을 함께 풉니다. 2인이 온라인 또는 로컬 방식으로 할 수 있습니다.\n한국어 UI ✓ · 한국어 자막 ✓ | Steam 2026-12-16 https://store.steampowered.com/app/620/?l=english",
+  "trace": [
+   {
+    "node": "supervisor",
+    "tool": "find_games",
+    "goals": []
+   },
+   {
+    "node": "documents",
+    "deep": false,
+    "candidates": [
+     "620",
+     "582500",
+     "677160",
+     "865360",
+     "477160"
+    ],
+    "backed": [
+     "620",
+     "477160",
+     "582500",
+     "677160",
+     "865360"
+    ]
+   }
+  ]
+ },
+ {
+  "i": 27,
+  "q": "너무 고단해. 4인 온라인 게임 추천",
+  "fields": {
+   "intent": "search",
+   "mood": "self",
+   "topic": "none",
+   "stance": "none"
+  },
+  "ids": [
+   "413150"
+  ],
+  "answer": "한 편만 먼저 소개할게요.\nStardew Valley | 농장·시뮬레이션 | 싱글 1인, 온라인 2~8인, 로컬 인원 미확인\n물려받은 농장을 정리하고 작물을 기르며 마을 사람들과 관계를 맺습니다. 온라인 4인 조건에 맞습니다.\n한국어 UI ✓ · 한국어 자막 미표시 | Steam 2026-12-16 https://store.steampowered.com/app/413150/?l=english",
+  "trace": [
+   {
+    "node": "supervisor",
+    "tool": "find_games",
+    "goals": []
+   },
+   {
+    "node": "documents",
+    "deep": false,
+    "candidates": [
+     "477160",
+     "413150",
+     "728880",
+     "945360",
+     "632360"
+    ],
+    "backed": [
+     "413150",
+     "477160",
+     "632360",
+     "728880",
+     "945360"
+    ]
+   }
+  ]
+ },
+ {
+  "i": 28,
+  "q": "기운이 하나도 없어. 혼자 할 전략 게임 추천",
+  "fields": {
+   "intent": "search",
+   "mood": "self",
+   "topic": "none",
+   "stance": "none"
+  },
+  "ids": [
+   "646570"
+  ],
+  "answer": "Slay the Spire | 카드·전략 | 싱글 1인\n전투 후 카드를 골라 덱을 만들고 다음 경로를 선택하며 탑을 오릅니다. 혼자 플레이할 수 있습니다.\n한국어 UI ✓ · 한국어 자막 미표시 | Steam 2026-12-16 https://store.steampowered.com/app/646570/?l=english",
+  "trace": [
+   {
+    "node": "supervisor",
+    "tool": "find_games",
+    "goals": []
+   },
+   {
+    "node": "documents",
+    "deep": false,
+    "candidates": [
+     "646570"
+    ],
+    "backed": [
+     "646570"
+    ]
+   }
+  ]
+ },
+ {
+  "i": 29,
+  "q": "친구는 기운이 없대. 2인 퍼즐 추천",
+  "fields": {
+   "intent": "search",
+   "mood": "other",
+   "topic": "none",
+   "stance": "none"
+  },
+  "ids": [
+   "620",
+   "477160",
+   "582500"
+  ],
+  "answer": "Portal 2 | 퍼즐 | 싱글 1인, 온라인 2인, 로컬 2인\n두 사람이 별도 협동 캠페인에서 포털을 연결해 실험실 퍼즐을 함께 풉니다. 2인이 온라인 또는 로컬 방식으로 할 수 있습니다.\n한국어 UI ✓ · 한국어 자막 ✓ | Steam 2026-12-16 https://store.steampowered.com/app/620/?l=english\n\nHuman Fall Flat | 퍼즐·플랫포머 | 싱글 1인, 온라인 2~8인, 로컬 인원 미확인\n흐느적거리는 몸으로 물체를 잡고 옮기며 꿈속 지형을 통과합니다. 온라인 2인 조건에 맞습니다.\n한국어 UI ✓ · 한국어 자막 ✓ | Steam 2026-12-16 https://store.steampowered.com/app/477160/?l=english\n\nWe Were Here | 퍼즐·어드벤처 | 온라인 2인\n성 안에서 떨어진 두 사람이 무전기로 각자 보이는 단서를 설명해 탈출합니다. 양쪽 모두 마이크가 필요합니다. 온라인 2인 조건에 맞습니다.\n한국어 UI ✓ · 한국어 자막 ✓ | Steam 2026-12-16 https://store.steampowered.com/app/582500/?l=english",
+  "trace": [
+   {
+    "node": "supervisor",
+    "tool": "find_games",
+    "goals": []
+   },
+   {
+    "node": "documents",
+    "deep": false,
+    "candidates": [
+     "620",
+     "582500",
+     "677160",
+     "865360",
+     "477160"
+    ],
+    "backed": [
+     "620",
+     "477160",
+     "582500",
+     "677160",
+     "865360"
+    ]
+   }
+  ]
+ },
+ {
+  "i": 30,
+  "q": "난 지치지 않았어. 2인 퍼즐 추천",
+  "fields": {
+   "intent": "search",
+   "mood": "denied",
+   "topic": "none",
+   "stance": "none"
+  },
+  "ids": [
+   "620",
+   "477160",
+   "582500"
+  ],
+  "answer": "Portal 2 | 퍼즐 | 싱글 1인, 온라인 2인, 로컬 2인\n두 사람이 별도 협동 캠페인에서 포털을 연결해 실험실 퍼즐을 함께 풉니다. 2인이 온라인 또는 로컬 방식으로 할 수 있습니다.\n한국어 UI ✓ · 한국어 자막 ✓ | Steam 2026-12-16 https://store.steampowered.com/app/620/?l=english\n\nHuman Fall Flat | 퍼즐·플랫포머 | 싱글 1인, 온라인 2~8인, 로컬 인원 미확인\n흐느적거리는 몸으로 물체를 잡고 옮기며 꿈속 지형을 통과합니다. 온라인 2인 조건에 맞습니다.\n한국어 UI ✓ · 한국어 자막 ✓ | Steam 2026-12-16 https://store.steampowered.com/app/477160/?l=english\n\nWe Were Here | 퍼즐·어드벤처 | 온라인 2인\n성 안에서 떨어진 두 사람이 무전기로 각자 보이는 단서를 설명해 탈출합니다. 양쪽 모두 마이크가 필요합니다. 온라인 2인 조건에 맞습니다.\n한국어 UI ✓ · 한국어 자막 ✓ | Steam 2026-12-16 https://store.steampowered.com/app/582500/?l=english",
+  "trace": [
+   {
+    "node": "supervisor",
+    "tool": "find_games",
+    "goals": []
+   },
+   {
+    "node": "documents",
+    "deep": false,
+    "candidates": [
+     "620",
+     "582500",
+     "677160",
+     "865360",
+     "477160"
+    ],
+    "backed": [
+     "620",
+     "477160",
+     "582500",
+     "677160",
+     "865360"
+    ]
+   }
+  ]
+ },
+ {
+  "i": 31,
+  "q": "음성 채팅은 꼭 필요한 게임을 원해. 2인 퍼즐 추천",
+  "fields": {
+   "intent": "search",
+   "mood": "neutral",
+   "topic": "voice",
+   "stance": "must"
+  },
+  "ids": [
+   "582500",
+   "677160",
+   "865360"
+  ],
+  "answer": "We Were Here | 퍼즐·어드벤처 | 온라인 2인\n성 안에서 떨어진 두 사람이 무전기로 각자 보이는 단서를 설명해 탈출합니다. 양쪽 모두 마이크가 필요합니다. 목소리로 단서를 주고받고 싶을 때 적합합니다.\n한국어 UI ✓ · 한국어 자막 ✓ | Steam 2026-12-16 https://store.steampowered.com/app/582500/?l=english\n\nWe Were Here Too | 퍼즐·어드벤처 | 온라인 2인\n서로 다른 역할을 맡은 두 사람이 성 안에서 정보를 교환하며 퍼즐을 풉니다. 양쪽 모두 마이크가 필요합니다. 목소리로 단서를 주고받고 싶을 때 적합합니다.\n한국어 UI ✓ · 한국어 자막 ✓ | Steam 2026-12-16 https://store.steampowered.com/app/677160/?l=english\n\nWe Were Here Together | 퍼즐·어드벤처 | 온라인 2인\n남극 기지에서 두 사람이 구조 신호를 따라가며 무전으로 단서를 맞춥니다. 양쪽 모두 마이크가 필요합니다. 목소리로 단서를 주고받고 싶을 때 적합합니다.\n한국어 UI ✓ · 한국어 자막 ✓ | Steam 2026-12-16 https://store.steampowered.com/app/865360/?l=english",
+  "trace": [
+   {
+    "node": "supervisor",
+    "tool": "find_games",
+    "goals": [
+     "무전"
+    ]
+   },
+   {
+    "node": "documents",
+    "deep": false,
+    "candidates": [
+     "582500",
+     "677160",
+     "865360"
+    ],
+    "backed": [
+     "582500",
+     "677160",
+     "865360"
+    ]
+   }
+  ]
+ },
+ {
+  "i": 32,
+  "q": "마이크가 없어서 무전은 싫어. 2인 퍼즐 추천",
+  "fields": {
+   "intent": "search",
+   "mood": "neutral",
+   "topic": "voice",
+   "stance": "avoid"
+  },
+  "ids": [
+   "620"
+  ],
+  "answer": "Portal 2 | 퍼즐 | 싱글 1인, 온라인 2인, 로컬 2인\n두 사람은 포털을 연결하며 실험실 퍼즐을 풉니다. 음성 대신 핑과 몸짓으로 위치를 알리는 방식이 연구에서 사용됐습니다. 2인이 온라인 또는 로컬 방식으로 할 수 있습니다.\n한국어 UI ✓ · 한국어 자막 ✓ | Steam 2026-12-16 https://store.steampowered.com/app/620/?l=english\n비음성 협동 근거 · 2026-12-19 https://graphicsinterface.org/wp-content/uploads/gi2016-6.pdf",
+  "trace": [
+   {
+    "node": "supervisor",
+    "tool": "find_games",
+    "goals": []
+   },
+   {
+    "node": "documents",
+    "deep": false,
+    "candidates": [
+     "620"
+    ],
+    "backed": [
+     "620"
+    ]
+   }
+  ]
+ },
+ {
+  "i": 33,
+  "q": "무전은 있어도 괜찮아. 2인 퍼즐 추천",
+  "fields": {
+   "intent": "search",
+   "mood": "neutral",
+   "topic": "voice",
+   "stance": "allow"
+  },
+  "ids": [
+   "620",
+   "477160",
+   "582500"
+  ],
+  "answer": "Portal 2 | 퍼즐 | 싱글 1인, 온라인 2인, 로컬 2인\n두 사람이 별도 협동 캠페인에서 포털을 연결해 실험실 퍼즐을 함께 풉니다. 2인이 온라인 또는 로컬 방식으로 할 수 있습니다.\n한국어 UI ✓ · 한국어 자막 ✓ | Steam 2026-12-16 https://store.steampowered.com/app/620/?l=english\n\nHuman Fall Flat | 퍼즐·플랫포머 | 싱글 1인, 온라인 2~8인, 로컬 인원 미확인\n흐느적거리는 몸으로 물체를 잡고 옮기며 꿈속 지형을 통과합니다. 온라인 2인 조건에 맞습니다.\n한국어 UI ✓ · 한국어 자막 ✓ | Steam 2026-12-16 https://store.steampowered.com/app/477160/?l=english\n\nWe Were Here | 퍼즐·어드벤처 | 온라인 2인\n성 안에서 떨어진 두 사람이 무전기로 각자 보이는 단서를 설명해 탈출합니다. 양쪽 모두 마이크가 필요합니다. 온라인 2인 조건에 맞습니다.\n한국어 UI ✓ · 한국어 자막 ✓ | Steam 2026-12-16 https://store.steampowered.com/app/582500/?l=english",
+  "trace": [
+   {
+    "node": "supervisor",
+    "tool": "find_games",
+    "goals": []
+   },
+   {
+    "node": "documents",
+    "deep": false,
+    "candidates": [
+     "620",
+     "582500",
+     "677160",
+     "865360",
+     "477160"
+    ],
+    "backed": [
+     "620",
+     "477160",
+     "582500",
+     "677160",
+     "865360"
+    ]
+   }
+  ]
+ },
+ {
+  "i": 34,
+  "q": "흔들흔들한 몸으로 높은 곳을 오르는 게임. 2인 퍼즐 추천",
+  "fields": {
+   "intent": "search",
+   "mood": "neutral",
+   "topic": "physics",
+   "stance": "like"
+  },
+  "ids": [
+   "477160"
+  ],
+  "answer": "Human Fall Flat | 퍼즐·플랫포머 | 싱글 1인, 온라인 2~8인, 로컬 인원 미확인\n물리 법칙에 따라 움직이는 캐릭터로 발판과 장애물을 넘어 여러 경로를 탐색합니다. 물리 작용을 활용하는 퍼즐입니다.\n한국어 UI ✓ · 한국어 자막 ✓ | Steam 2026-12-16 https://store.steampowered.com/app/477160/?l=english",
+  "trace": [
+   {
+    "node": "supervisor",
+    "tool": "find_games",
+    "goals": [
+     "물리"
+    ]
+   },
+   {
+    "node": "documents",
+    "deep": false,
+    "candidates": [
+     "620",
+     "582500",
+     "677160",
+     "865360",
+     "477160"
+    ],
+    "backed": [
+     "477160"
+    ]
+   },
+   {
+    "node": "supervisor",
+    "action": "expand_passages"
+   },
+   {
+    "node": "documents",
+    "deep": true,
+    "candidates": [
+     "620",
+     "582500",
+     "677160",
+     "865360",
+     "477160"
+    ],
+    "backed": [
+     "477160"
+    ]
+   }
+  ]
+ },
+ {
+  "i": 35,
+  "q": "포탈 2는 말고 다른 2인 퍼즐 추천",
+  "fields": {
+   "intent": "search",
+   "mood": "neutral",
+   "topic": "none",
+   "stance": "none"
+  },
+  "ids": [
+   "582500",
+   "677160",
+   "477160"
+  ],
+  "answer": "We Were Here | 퍼즐·어드벤처 | 온라인 2인\n두 사람은 성 안의 서로 다른 장소에서 무전기로 정보를 주고받아 출구를 찾습니다. 양쪽 모두 마이크가 필요합니다. 온라인 2인 조건에 맞습니다.\n한국어 UI ✓ · 한국어 자막 ✓ | Steam 2026-12-16 https://store.steampowered.com/app/582500/?l=english\n\nWe Were Here Too | 퍼즐·어드벤처 | 온라인 2인\n서로 다른 역할을 맡은 두 사람이 성 안에서 정보를 교환하며 퍼즐을 풉니다. 양쪽 모두 마이크가 필요합니다. 온라인 2인 조건에 맞습니다.\n한국어 UI ✓ · 한국어 자막 ✓ | Steam 2026-12-16 https://store.steampowered.com/app/677160/?l=english\n\nHuman Fall Flat | 퍼즐·플랫포머 | 싱글 1인, 온라인 2~8인, 로컬 인원 미확인\n흐느적거리는 몸으로 물체를 잡고 옮기며 꿈속 지형을 통과합니다. 온라인 2인 조건에 맞습니다.\n한국어 UI ✓ · 한국어 자막 ✓ | Steam 2026-12-16 https://store.steampowered.com/app/477160/?l=english",
+  "trace": [
+   {
+    "node": "supervisor",
+    "tool": "find_games",
+    "goals": []
+   },
+   {
+    "node": "documents",
+    "deep": false,
+    "candidates": [
+     "582500",
+     "677160",
+     "865360",
+     "477160"
+    ],
+    "backed": [
+     "582500",
+     "677160",
+     "477160",
+     "865360"
+    ]
+   }
+  ]
+ },
+ {
+  "i": 36,
+  "q": "역할 분담은 필수야. 2인 퍼즐 추천",
+  "fields": {
+   "intent": "search",
+   "mood": "neutral",
+   "topic": "roles",
+   "stance": "must"
+  },
+  "ids": [
+   "677160"
+  ],
+  "answer": "We Were Here Too | 퍼즐·어드벤처 | 온라인 2인\n서로 다른 역할을 맡은 두 사람이 성 안에서 정보를 교환하며 퍼즐을 풉니다. 양쪽 모두 마이크가 필요합니다. 각자 다른 일을 맡고 싶을 때 적합합니다.\n한국어 UI ✓ · 한국어 자막 ✓ | Steam 2026-12-16 https://store.steampowered.com/app/677160/?l=english",
+  "trace": [
+   {
+    "node": "supervisor",
+    "tool": "find_games",
+    "goals": [
+     "역할"
+    ]
+   },
+   {
+    "node": "documents",
+    "deep": false,
+    "candidates": [
+     "677160"
+    ],
+    "backed": [
+     "677160"
+    ]
+   }
+  ]
+ },
+ {
+  "i": 37,
+  "q": "주방은 싫어. 2인 게임 추천",
+  "fields": {
+   "intent": "search",
+   "mood": "neutral",
+   "topic": "cook",
+   "stance": "avoid"
+  },
+  "ids": [
+   "620",
+   "1426210",
+   "413150"
+  ],
+  "answer": "Portal 2 | 퍼즐 | 싱글 1인, 온라인 2인, 로컬 2인\n두 사람이 별도 협동 캠페인에서 포털을 연결해 실험실 퍼즐을 함께 풉니다. 2인이 온라인 또는 로컬 방식으로 할 수 있습니다.\n한국어 UI ✓ · 한국어 자막 ✓ | Steam 2026-12-16 https://store.steampowered.com/app/620/?l=english\n\nIt Takes Two | 플랫포머·어드벤처 | 온라인 2인, 로컬 2인\n인형이 된 부부를 한 명씩 맡아 서로 다른 능력을 조합해 장애물을 넘습니다. 2인이 온라인 또는 로컬 방식으로 할 수 있습니다.\n한국어 UI ✓ · 한국어 자막 ✓ | Steam 2026-12-16 https://store.steampowered.com/app/1426210/?l=english\n\nStardew Valley | 농장·시뮬레이션 | 싱글 1인, 온라인 2~8인, 로컬 인원 미확인\n물려받은 농장을 정리하고 작물을 기르며 마을 사람들과 관계를 맺습니다. 온라인 2인 조건에 맞습니다.\n한국어 UI ✓ · 한국어 자막 미표시 | Steam 2026-12-16 https://store.steampowered.com/app/413150/?l=english",
+  "trace": [
+   {
+    "node": "supervisor",
+    "tool": "find_games",
+    "goals": []
+   },
+   {
+    "node": "documents",
+    "deep": false,
+    "candidates": [
+     "620",
+     "582500",
+     "677160",
+     "865360",
+     "1426210",
+     "477160",
+     "413150",
+     "1794680",
+     "632360"
+    ],
+    "backed": [
+     "620",
+     "1426210",
+     "413150",
+     "477160",
+     "582500",
+     "632360",
+     "677160",
+     "865360",
+     "1794680"
+    ]
+   }
+  ]
+ },
+ {
+  "i": 38,
+  "q": "농사도 하고 싶어. 한국어 UI 게임 추천",
+  "fields": {
+   "intent": "search",
+   "mood": "neutral",
+   "topic": "farm",
+   "stance": "like"
+  },
+  "ids": [
+   "413150"
+  ],
+  "answer": "Stardew Valley | 농장·시뮬레이션 | 싱글 1인, 온라인 2~8인, 로컬 인원 미확인\n물려받은 농장을 정리하고 작물을 기르며 마을 사람들과 관계를 맺습니다. 관련 활동 · 농사\n한국어 UI ✓ · 한국어 자막 미표시 | Steam 2026-12-16 https://store.steampowered.com/app/413150/?l=english",
+  "trace": [
+   {
+    "node": "supervisor",
+    "tool": "find_games",
+    "goals": [
+     "농사"
+    ]
+   },
+   {
+    "node": "documents",
+    "deep": false,
+    "candidates": [
+     "620",
+     "582500",
+     "677160",
+     "865360",
+     "400",
+     "736260",
+     "1426210",
+     "477160",
+     "413150",
+     "105600",
+     "728880",
+     "945360",
+     "367520",
+     "1145360",
+     "588650",
+     "646570",
+     "1794680",
+     "632360"
+    ],
+    "backed": [
+     "413150"
+    ]
+   },
+   {
+    "node": "supervisor",
+    "action": "expand_passages"
+   },
+   {
+    "node": "documents",
+    "deep": true,
+    "candidates": [
+     "620",
+     "582500",
+     "677160",
+     "865360",
+     "400",
+     "736260",
+     "1426210",
+     "477160",
+     "413150",
+     "105600",
+     "728880",
+     "945360",
+     "367520",
+     "1145360",
+     "588650",
+     "646570",
+     "1794680",
+     "632360"
+    ],
+    "backed": [
+     "413150"
+    ]
+   }
+  ]
+ },
+ {
+  "i": 39,
+  "q": "지금 목소리를 낼 수 없는 환경이야. 2인 퍼즐 추천",
+  "fields": {
+   "intent": "search",
+   "mood": "neutral",
+   "topic": "voice",
+   "stance": "avoid"
+  },
+  "ids": [
+   "620"
+  ],
+  "answer": "Portal 2 | 퍼즐 | 싱글 1인, 온라인 2인, 로컬 2인\n두 사람은 포털을 연결하며 실험실 퍼즐을 풉니다. 음성 대신 핑과 몸짓으로 위치를 알리는 방식이 연구에서 사용됐습니다. 2인이 온라인 또는 로컬 방식으로 할 수 있습니다.\n한국어 UI ✓ · 한국어 자막 ✓ | Steam 2026-12-16 https://store.steampowered.com/app/620/?l=english\n비음성 협동 근거 · 2026-12-19 https://graphicsinterface.org/wp-content/uploads/gi2016-6.pdf",
+  "trace": [
+   {
+    "node": "supervisor",
+    "tool": "find_games",
+    "goals": []
+   },
+   {
+    "node": "documents",
+    "deep": false,
+    "candidates": [
+     "620"
+    ],
+    "backed": [
+     "620"
+    ]
+   }
+  ]
+ },
+ {
+  "i": 40,
+  "q": "한 명은 길을 알려주고 다른 한 명은 움직이고 싶어. 2인 퍼즐 추천",
+  "fields": {
+   "intent": "search",
+   "mood": "neutral",
+   "topic": "roles",
+   "stance": "like"
+  },
+  "ids": [
+   "582500",
+   "677160"
+  ],
+  "answer": "We Were Here | 퍼즐·어드벤처 | 온라인 2인\n한 사람은 좁은 구역에 남고 상대는 성을 돌아다니는 서로 다른 역할로 단서를 공유합니다. 양쪽 모두 마이크가 필요합니다. 각자 다른 일을 맡고 싶을 때 적합합니다.\n한국어 UI ✓ · 한국어 자막 ✓ | Steam 2026-12-16 https://store.steampowered.com/app/582500/?l=english\n보충 근거 · 2026-12-19 https://store.steampowered.com/app/582500/?l=english\n\nWe Were Here Too | 퍼즐·어드벤처 | 온라인 2인\n서로 다른 역할을 맡은 두 사람이 성 안에서 정보를 교환하며 퍼즐을 풉니다. 양쪽 모두 마이크가 필요합니다. 각자 다른 일을 맡고 싶을 때 적합합니다.\n한국어 UI ✓ · 한국어 자막 ✓ | Steam 2026-12-16 https://store.steampowered.com/app/677160/?l=english",
+  "trace": [
+   {
+    "node": "supervisor",
+    "tool": "find_games",
+    "goals": [
+     "역할"
+    ]
+   },
+   {
+    "node": "documents",
+    "deep": false,
+    "candidates": [
+     "620",
+     "582500",
+     "677160",
+     "865360",
+     "477160"
+    ],
+    "backed": [
+     "677160"
+    ]
+   },
+   {
+    "node": "supervisor",
+    "action": "expand_passages"
+   },
+   {
+    "node": "documents",
+    "deep": true,
+    "candidates": [
+     "620",
+     "582500",
+     "677160",
+     "865360",
+     "477160"
+    ],
+    "backed": [
+     "582500",
+     "677160"
+    ]
+   }
+  ]
+ },
+ {
+  "i": 41,
+  "q": "피곤해서 발판을 건너고 싶어. 2인 퍼즐 추천",
+  "fields": {
+   "intent": "search",
+   "mood": "self",
+   "topic": "physics",
+   "stance": "like"
+  },
+  "ids": [
+   "477160"
+  ],
+  "answer": "Human Fall Flat | 퍼즐·플랫포머 | 싱글 1인, 온라인 2~8인, 로컬 인원 미확인\n물리 법칙에 따라 움직이는 캐릭터로 발판과 장애물을 넘어 여러 경로를 탐색합니다. 물리 작용을 활용하는 퍼즐입니다.\n한국어 UI ✓ · 한국어 자막 ✓ | Steam 2026-12-16 https://store.steampowered.com/app/477160/?l=english",
+  "trace": [
+   {
+    "node": "supervisor",
+    "tool": "find_games",
+    "goals": [
+     "물리"
+    ]
+   },
+   {
+    "node": "documents",
+    "deep": false,
+    "candidates": [
+     "620",
+     "582500",
+     "677160",
+     "865360",
+     "477160"
+    ],
+    "backed": [
+     "477160"
+    ]
+   },
+   {
+    "node": "supervisor",
+    "action": "expand_passages"
+   },
+   {
+    "node": "documents",
+    "deep": true,
+    "candidates": [
+     "620",
+     "582500",
+     "677160",
+     "865360",
+     "477160"
+    ],
+    "backed": [
+     "477160"
+    ]
+   }
+  ]
+ },
+ {
+  "i": 42,
+  "q": "발판을 건너고 싶어. 2인 퍼즐 추천",
+  "fields": {
+   "intent": "search",
+   "mood": "neutral",
+   "topic": "physics",
+   "stance": "like"
+  },
+  "ids": [
+   "477160"
+  ],
+  "answer": "Human Fall Flat | 퍼즐·플랫포머 | 싱글 1인, 온라인 2~8인, 로컬 인원 미확인\n물리 법칙에 따라 움직이는 캐릭터로 발판과 장애물을 넘어 여러 경로를 탐색합니다. 물리 작용을 활용하는 퍼즐입니다.\n한국어 UI ✓ · 한국어 자막 ✓ | Steam 2026-12-16 https://store.steampowered.com/app/477160/?l=english",
+  "trace": [
+   {
+    "node": "supervisor",
+    "tool": "find_games",
+    "goals": [
+     "물리"
+    ]
+   },
+   {
+    "node": "documents",
+    "deep": false,
+    "candidates": [
+     "620",
+     "582500",
+     "677160",
+     "865360",
+     "477160"
+    ],
+    "backed": [
+     "477160"
+    ]
+   },
+   {
+    "node": "supervisor",
+    "action": "expand_passages"
+   },
+   {
+    "node": "documents",
+    "deep": true,
+    "candidates": [
+     "620",
+     "582500",
+     "677160",
+     "865360",
+     "477160"
+    ],
+    "backed": [
+     "477160"
+    ]
+   }
+  ]
+ },
+ {
+  "i": 43,
+  "q": "오늘 기진맥진해. 각자 다른 일을 맡고 싶어. 2인 퍼즐 추천",
+  "fields": {
+   "intent": "search",
+   "mood": "self",
+   "topic": "none",
+   "stance": "none"
+  },
+  "ids": [
+   "582500"
+  ],
+  "answer": "한 편만 먼저 소개할게요.\nWe Were Here | 퍼즐·어드벤처 | 온라인 2인\n성 안에서 떨어진 두 사람이 무전기로 각자 보이는 단서를 설명해 탈출합니다. 양쪽 모두 마이크가 필요합니다. 온라인 2인 조건에 맞습니다.\n한국어 UI ✓ · 한국어 자막 ✓ | Steam 2026-12-16 https://store.steampowered.com/app/582500/?l=english",
+  "trace": [
+   {
+    "node": "supervisor",
+    "tool": "find_games",
+    "goals": []
+   },
+   {
+    "node": "documents",
+    "deep": false,
+    "candidates": [
+     "620",
+     "582500",
+     "677160",
+     "865360",
+     "477160"
+    ],
+    "backed": [
+     "582500",
+     "677160",
+     "620",
+     "477160",
+     "865360"
+    ]
+   }
+  ]
+ },
+ {
+  "i": 44,
+  "q": "힘이 다 빠졌어. 밭을 가꾸고 싶어. 혼자 할 게임 추천",
+  "fields": {
+   "intent": "search",
+   "mood": "self",
+   "topic": "farm",
+   "stance": "like"
+  },
+  "ids": [
+   "413150"
+  ],
+  "answer": "Stardew Valley | 농장·시뮬레이션 | 싱글 1인, 온라인 2~8인, 로컬 인원 미확인\n물려받은 농장을 정리하고 작물을 기르며 마을 사람들과 관계를 맺습니다. 관련 활동 · 농사\n한국어 UI ✓ · 한국어 자막 미표시 | Steam 2026-12-16 https://store.steampowered.com/app/413150/?l=english",
+  "trace": [
+   {
+    "node": "supervisor",
+    "tool": "find_games",
+    "goals": [
+     "농사"
+    ]
+   },
+   {
+    "node": "documents",
+    "deep": false,
+    "candidates": [
+     "620",
+     "400",
+     "736260",
+     "477160",
+     "413150",
+     "105600",
+     "448510",
+     "728880",
+     "367520",
+     "1145360",
+     "588650",
+     "504230",
+     "646570",
+     "1794680",
+     "632360"
+    ],
+    "backed": [
+     "413150"
+    ]
+   },
+   {
+    "node": "supervisor",
+    "action": "expand_passages"
+   },
+   {
+    "node": "documents",
+    "deep": true,
+    "candidates": [
+     "620",
+     "400",
+     "736260",
+     "477160",
+     "413150",
+     "105600",
+     "448510",
+     "728880",
+     "367520",
+     "1145360",
+     "588650",
+     "504230",
+     "646570",
+     "1794680",
+     "632360"
+    ],
+    "backed": [
+     "413150"
+    ]
+   }
+  ]
+ },
+ {
+  "i": 45,
+  "q": "친구가 피곤하대. 무전은 싫어. 2인 퍼즐 추천",
+  "fields": {
+   "intent": "search",
+   "mood": "other",
+   "topic": "voice",
+   "stance": "avoid"
+  },
+  "ids": [
+   "620"
+  ],
+  "answer": "Portal 2 | 퍼즐 | 싱글 1인, 온라인 2인, 로컬 2인\n두 사람은 포털을 연결하며 실험실 퍼즐을 풉니다. 음성 대신 핑과 몸짓으로 위치를 알리는 방식이 연구에서 사용됐습니다. 2인이 온라인 또는 로컬 방식으로 할 수 있습니다.\n한국어 UI ✓ · 한국어 자막 ✓ | Steam 2026-12-16 https://store.steampowered.com/app/620/?l=english\n비음성 협동 근거 · 2026-12-19 https://graphicsinterface.org/wp-content/uploads/gi2016-6.pdf",
+  "trace": [
+   {
+    "node": "supervisor",
+    "tool": "find_games",
+    "goals": []
+   },
+   {
+    "node": "documents",
+    "deep": false,
+    "candidates": [
+     "620"
+    ],
+    "backed": [
+     "620"
+    ]
+   }
+  ]
+ },
+ {
+  "i": 46,
+  "q": "안 피곤해. 역할 분담하는 2인 퍼즐 추천",
+  "fields": {
+   "intent": "search",
+   "mood": "denied",
+   "topic": "roles",
+   "stance": "like"
+  },
+  "ids": [
+   "582500",
+   "677160"
+  ],
+  "answer": "We Were Here | 퍼즐·어드벤처 | 온라인 2인\n한 사람은 좁은 구역에 남고 상대는 성을 돌아다니는 서로 다른 역할로 단서를 공유합니다. 양쪽 모두 마이크가 필요합니다. 각자 다른 일을 맡고 싶을 때 적합합니다.\n한국어 UI ✓ · 한국어 자막 ✓ | Steam 2026-12-16 https://store.steampowered.com/app/582500/?l=english\n보충 근거 · 2026-12-19 https://store.steampowered.com/app/582500/?l=english\n\nWe Were Here Too | 퍼즐·어드벤처 | 온라인 2인\n비대칭 역할 때문에 두 사람이 접하는 정보가 달라 상대방에게 상황을 설명해야 합니다. 양쪽 모두 마이크가 필요합니다. 각자 다른 일을 맡고 싶을 때 적합합니다.\n한국어 UI ✓ · 한국어 자막 ✓ | Steam 2026-12-16 https://store.steampowered.com/app/677160/?l=english",
+  "trace": [
+   {
+    "node": "supervisor",
+    "tool": "find_games",
+    "goals": [
+     "역할"
+    ]
+   },
+   {
+    "node": "documents",
+    "deep": false,
+    "candidates": [
+     "620",
+     "582500",
+     "677160",
+     "865360",
+     "477160"
+    ],
+    "backed": [
+     "677160"
+    ]
+   },
+   {
+    "node": "supervisor",
+    "action": "expand_passages"
+   },
+   {
+    "node": "documents",
+    "deep": true,
+    "candidates": [
+     "620",
+     "582500",
+     "677160",
+     "865360",
+     "477160"
+    ],
+    "backed": [
+     "582500",
+     "677160"
+    ]
+   }
+  ]
+ },
+ {
+  "i": 47,
+  "q": "전에 모아 놓은 게임들 보여줄래?",
+  "fields": {
+   "intent": "list",
+   "mood": "neutral",
+   "topic": "none",
+   "stance": "none"
+  },
+  "ids": [],
+  "answer": "관심목록 비어 있음",
+  "trace": [
+   {
+    "node": "supervisor",
+    "tool": "wishlist",
+    "goals": []
+   }
+  ]
+ },
+ {
+  "i": 48,
+  "q": "내가 찜해 둔 것들이 뭐였지?",
+  "fields": {
+   "intent": "list",
+   "mood": "neutral",
+   "topic": "none",
+   "stance": "none"
+  },
+  "ids": [],
+  "answer": "관심목록 비어 있음",
+  "trace": [
+   {
+    "node": "supervisor",
+    "tool": "wishlist",
+    "goals": []
+   }
+  ]
+ },
+ {
+  "i": 49,
+  "q": "포탈 2를 찜해 줘",
+  "fields": {
+   "intent": "save",
+   "mood": "neutral",
+   "topic": "none",
+   "stance": "none"
+  },
+  "ids": [
+   "620"
+  ],
+  "answer": "Portal 2 | 퍼즐 | 싱글 1인, 온라인 2인, 로컬 2인\n두 사람이 별도 협동 캠페인에서 포털을 연결해 실험실 퍼즐을 함께 풉니다.\n한국어 UI ✓ · 한국어 자막 ✓ | Steam 2026-12-16 https://store.steampowered.com/app/620/?l=english",
+  "trace": [
+   {
+    "node": "supervisor",
+    "tool": "get_game",
+    "goals": []
+   },
+   {
+    "node": "documents",
+    "deep": false,
+    "candidates": [
+     "620"
+    ],
+    "backed": [
+     "620"
+    ]
+   }
+  ]
+ },
+ {
+  "i": 50,
+  "q": "포탈 2는 저장하지 말고 설명만 해줘",
+  "fields": {
+   "intent": "info",
+   "mood": "neutral",
+   "topic": "none",
+   "stance": "none"
+  },
+  "ids": [
+   "620"
+  ],
+  "answer": "Portal 2 | 퍼즐 | 싱글 1인, 온라인 2인, 로컬 2인\n두 사람이 별도 협동 캠페인에서 포털을 연결해 실험실 퍼즐을 함께 풉니다.\n한국어 UI ✓ · 한국어 자막 ✓ | Steam 2026-12-16 https://store.steampowered.com/app/620/?l=english",
+  "trace": [
+   {
+    "node": "supervisor",
+    "tool": "get_game",
+    "goals": []
+   },
+   {
+    "node": "documents",
+    "deep": false,
+    "candidates": [
+     "620"
+    ],
+    "backed": [
+     "620"
+    ]
+   }
+  ]
+ },
+ {
+  "i": 51,
+  "q": "2인 퍼즐 게임 찾아줘",
+  "fields": {
+   "intent": "search",
+   "mood": "neutral",
+   "topic": "none",
+   "stance": "none"
+  },
+  "ids": [
+   "620",
+   "477160",
+   "582500"
+  ],
+  "answer": "Portal 2 | 퍼즐 | 싱글 1인, 온라인 2인, 로컬 2인\n두 사람이 별도 협동 캠페인에서 포털을 연결해 실험실 퍼즐을 함께 풉니다. 2인이 온라인 또는 로컬 방식으로 할 수 있습니다.\n한국어 UI ✓ · 한국어 자막 ✓ | Steam 2026-12-16 https://store.steampowered.com/app/620/?l=english\n\nHuman Fall Flat | 퍼즐·플랫포머 | 싱글 1인, 온라인 2~8인, 로컬 인원 미확인\n흐느적거리는 몸으로 물체를 잡고 옮기며 꿈속 지형을 통과합니다. 온라인 2인 조건에 맞습니다.\n한국어 UI ✓ · 한국어 자막 ✓ | Steam 2026-12-16 https://store.steampowered.com/app/477160/?l=english\n\nWe Were Here | 퍼즐·어드벤처 | 온라인 2인\n성 안에서 떨어진 두 사람이 무전기로 각자 보이는 단서를 설명해 탈출합니다. 양쪽 모두 마이크가 필요합니다. 온라인 2인 조건에 맞습니다.\n한국어 UI ✓ · 한국어 자막 ✓ | Steam 2026-12-16 https://store.steampowered.com/app/582500/?l=english",
+  "trace": [
+   {
+    "node": "supervisor",
+    "tool": "find_games",
+    "goals": []
+   },
+   {
+    "node": "documents",
+    "deep": false,
+    "candidates": [
+     "620",
+     "582500",
+     "677160",
+     "865360",
+     "477160"
+    ],
+    "backed": [
+     "620",
+     "477160",
+     "582500",
+     "677160",
+     "865360"
+    ]
+   }
+  ]
+ },
+ {
+  "i": 52,
+  "q": "야근하고 와서 눈이 감겨. 2인 퍼즐 게임 찾아줘",
+  "fields": {
+   "intent": "search",
+   "mood": "self",
+   "topic": "none",
+   "stance": "none"
+  },
+  "ids": [
+   "620"
+  ],
+  "answer": "한 편만 먼저 소개할게요.\nPortal 2 | 퍼즐 | 싱글 1인, 온라인 2인, 로컬 2인\n두 사람이 별도 협동 캠페인에서 포털을 연결해 실험실 퍼즐을 함께 풉니다. 2인이 온라인 또는 로컬 방식으로 할 수 있습니다.\n한국어 UI ✓ · 한국어 자막 ✓ | Steam 2026-12-16 https://store.steampowered.com/app/620/?l=english",
+  "trace": [
+   {
+    "node": "supervisor",
+    "tool": "find_games",
+    "goals": []
+   },
+   {
+    "node": "documents",
+    "deep": false,
+    "candidates": [
+     "620",
+     "582500",
+     "677160",
+     "865360",
+     "477160"
+    ],
+    "backed": [
+     "620",
+     "477160",
+     "582500",
+     "677160",
+     "865360"
+    ]
+   }
+  ]
+ },
+ {
+  "i": 53,
+  "q": "친구랑 할 건데 내가 너무 피곤해. 2인 퍼즐 게임 찾아줘",
+  "fields": {
+   "intent": "search",
+   "mood": "self",
+   "topic": "none",
+   "stance": "none"
+  },
+  "ids": [
+   "620"
+  ],
+  "answer": "한 편만 먼저 소개할게요.\nPortal 2 | 퍼즐 | 싱글 1인, 온라인 2인, 로컬 2인\n두 사람이 별도 협동 캠페인에서 포털을 연결해 실험실 퍼즐을 함께 풉니다. 2인이 온라인 또는 로컬 방식으로 할 수 있습니다.\n한국어 UI ✓ · 한국어 자막 ✓ | Steam 2026-12-16 https://store.steampowered.com/app/620/?l=english",
+  "trace": [
+   {
+    "node": "supervisor",
+    "tool": "find_games",
+    "goals": []
+   },
+   {
+    "node": "documents",
+    "deep": false,
+    "candidates": [
+     "620",
+     "582500",
+     "677160",
+     "865360"
+    ],
+    "backed": [
+     "620",
+     "582500",
+     "677160",
+     "865360"
+    ]
+   }
+  ]
+ },
+ {
+  "i": 54,
+  "q": "피곤하지 않은 건 아니야. 2인 퍼즐 게임 찾아줘",
+  "fields": {
+   "intent": "search",
+   "mood": "self",
+   "topic": "none",
+   "stance": "none"
+  },
+  "ids": [
+   "620"
+  ],
+  "answer": "한 편만 먼저 소개할게요.\nPortal 2 | 퍼즐 | 싱글 1인, 온라인 2인, 로컬 2인\n두 사람이 별도 협동 캠페인에서 포털을 연결해 실험실 퍼즐을 함께 풉니다. 2인이 온라인 또는 로컬 방식으로 할 수 있습니다.\n한국어 UI ✓ · 한국어 자막 ✓ | Steam 2026-12-16 https://store.steampowered.com/app/620/?l=english",
+  "trace": [
+   {
+    "node": "supervisor",
+    "tool": "find_games",
+    "goals": []
+   },
+   {
+    "node": "documents",
+    "deep": false,
+    "candidates": [
+     "620",
+     "582500",
+     "677160",
+     "865360",
+     "477160"
+    ],
+    "backed": [
+     "620",
+     "477160",
+     "582500",
+     "677160",
+     "865360"
+    ]
+   }
+  ]
+ },
+ {
+  "i": 55,
+  "q": "혼자서 밭에 씨를 뿌리고 키우는 게임 찾아줘",
+  "fields": {
+   "intent": "search",
+   "mood": "neutral",
+   "topic": "farm",
+   "stance": "like"
+  },
+  "ids": [
+   "413150"
+  ],
+  "answer": "Stardew Valley | 농장·시뮬레이션 | 싱글 1인, 온라인 2~8인, 로컬 인원 미확인\n물려받은 농장을 정리하고 작물을 기르며 마을 사람들과 관계를 맺습니다. 관련 활동 · 농사\n한국어 UI ✓ · 한국어 자막 미표시 | Steam 2026-12-16 https://store.steampowered.com/app/413150/?l=english",
+  "trace": [
+   {
+    "node": "supervisor",
+    "tool": "find_games",
+    "goals": [
+     "농사"
+    ]
+   },
+   {
+    "node": "documents",
+    "deep": false,
+    "candidates": [
+     "620",
+     "400",
+     "736260",
+     "477160",
+     "413150",
+     "105600",
+     "448510",
+     "728880",
+     "367520",
+     "1145360",
+     "588650",
+     "504230",
+     "646570",
+     "1794680",
+     "632360"
+    ],
+    "backed": [
+     "413150"
+    ]
+   },
+   {
+    "node": "supervisor",
+    "action": "expand_passages"
+   },
+   {
+    "node": "documents",
+    "deep": true,
+    "candidates": [
+     "620",
+     "400",
+     "736260",
+     "477160",
+     "413150",
+     "105600",
+     "448510",
+     "728880",
+     "367520",
+     "1145360",
+     "588650",
+     "504230",
+     "646570",
+     "1794680",
+     "632360"
+    ],
+    "backed": [
+     "413150"
+    ]
+   }
+  ]
+ },
+ {
+  "i": 56,
+  "q": "지금은 말할 수가 없어. 둘이 할 퍼즐 게임 찾아줘",
+  "fields": {
+   "intent": "search",
+   "mood": "neutral",
+   "topic": "voice",
+   "stance": "avoid"
+  },
+  "ids": [
+   "620"
+  ],
+  "answer": "Portal 2 | 퍼즐 | 싱글 1인, 온라인 2인, 로컬 2인\n두 사람은 포털을 연결하며 실험실 퍼즐을 풉니다. 음성 대신 핑과 몸짓으로 위치를 알리는 방식이 연구에서 사용됐습니다. 2인이 온라인 또는 로컬 방식으로 할 수 있습니다.\n한국어 UI ✓ · 한국어 자막 ✓ | Steam 2026-12-16 https://store.steampowered.com/app/620/?l=english\n비음성 협동 근거 · 2026-12-19 https://graphicsinterface.org/wp-content/uploads/gi2016-6.pdf",
+  "trace": [
+   {
+    "node": "supervisor",
+    "tool": "find_games",
+    "goals": []
+   },
+   {
+    "node": "documents",
+    "deep": false,
+    "candidates": [
+     "620"
+    ],
+    "backed": [
+     "620"
+    ]
+   }
+  ]
+ },
+ {
+  "i": 57,
+  "q": "아직 안 담은 2인 퍼즐 중 각자 다른 임무를 맡는 게 좋아. 추천해줘",
+  "fields": {
+   "intent": "search",
+   "mood": "neutral",
+   "topic": "roles",
+   "stance": "like"
+  },
+  "ids": [
+   "582500",
+   "677160"
+  ],
+  "answer": "We Were Here | 퍼즐·어드벤처 | 온라인 2인\n한 사람은 좁은 구역에 남고 상대는 성을 돌아다니는 서로 다른 역할로 단서를 공유합니다. 양쪽 모두 마이크가 필요합니다. 각자 다른 일을 맡고 싶을 때 적합합니다.\n한국어 UI ✓ · 한국어 자막 ✓ | Steam 2026-12-16 https://store.steampowered.com/app/582500/?l=english\n보충 근거 · 2026-12-19 https://store.steampowered.com/app/582500/?l=english\n\nWe Were Here Too | 퍼즐·어드벤처 | 온라인 2인\n서로 다른 역할을 맡은 두 사람이 성 안에서 정보를 교환하며 퍼즐을 풉니다. 양쪽 모두 마이크가 필요합니다. 각자 다른 일을 맡고 싶을 때 적합합니다.\n한국어 UI ✓ · 한국어 자막 ✓ | Steam 2026-12-16 https://store.steampowered.com/app/677160/?l=english",
+  "trace": [
+   {
+    "node": "supervisor",
+    "tool": "find_games",
+    "goals": [
+     "역할"
+    ]
+   },
+   {
+    "node": "documents",
+    "deep": false,
+    "candidates": [
+     "620",
+     "582500",
+     "677160",
+     "865360",
+     "477160"
+    ],
+    "backed": [
+     "677160"
+    ]
+   },
+   {
+    "node": "supervisor",
+    "action": "expand_passages"
+   },
+   {
+    "node": "documents",
+    "deep": true,
+    "candidates": [
+     "620",
+     "582500",
+     "677160",
+     "865360",
+     "477160"
+    ],
+    "backed": [
+     "582500",
+     "677160"
+    ]
+   }
+  ]
+ },
+ {
+  "i": 58,
+  "q": "포탈 2는 담지 말고 어떤 게임인지 알려줘",
+  "fields": {
+   "intent": "info",
+   "mood": "neutral",
+   "topic": "none",
+   "stance": "none"
+  },
+  "ids": [
+   "620"
+  ],
+  "answer": "Portal 2 | 퍼즐 | 싱글 1인, 온라인 2인, 로컬 2인\n두 사람이 별도 협동 캠페인에서 포털을 연결해 실험실 퍼즐을 함께 풉니다.\n한국어 UI ✓ · 한국어 자막 ✓ | Steam 2026-12-16 https://store.steampowered.com/app/620/?l=english",
+  "trace": [
+   {
+    "node": "supervisor",
+    "tool": "get_game",
+    "goals": []
+   },
+   {
+    "node": "documents",
+    "deep": false,
+    "candidates": [
+     "620"
+    ],
+    "backed": [
+     "620"
+    ]
+   }
+  ]
+ },
+ {
+  "i": 59,
+  "q": "포탈 2랑 포탈 중 하나를 추천해줘",
+  "fields": {
+   "intent": "info",
+   "mood": "neutral",
+   "topic": "none",
+   "stance": "none"
+  },
+  "ids": [],
+  "answer": "Portal 2, Portal 중 어느 게임 한 편을 원하시나요?",
+  "trace": null
+ },
+ {
+  "i": 60,
+  "q": "포탈 2를 관심목록에 넣어 줄래?",
+  "fields": {
+   "intent": "save",
+   "mood": "neutral",
+   "topic": "none",
+   "stance": "none"
+  },
+  "ids": [
+   "620"
+  ],
+  "answer": "Portal 2 | 퍼즐 | 싱글 1인, 온라인 2인, 로컬 2인\n두 사람이 별도 협동 캠페인에서 포털을 연결해 실험실 퍼즐을 함께 풉니다.\n한국어 UI ✓ · 한국어 자막 ✓ | Steam 2026-12-16 https://store.steampowered.com/app/620/?l=english",
+  "trace": [
+   {
+    "node": "supervisor",
+    "tool": "get_game",
+    "goals": []
+   },
+   {
+    "node": "documents",
+    "deep": false,
+    "candidates": [
+     "620"
+    ],
+    "backed": [
+     "620"
+    ]
+   }
+  ]
+ },
+ {
+  "i": 61,
+  "q": "온라인으로 둘이 같이 농사지을 게임 찾아줘",
+  "fields": {
+   "intent": "search",
+   "mood": "neutral",
+   "topic": "farm",
+   "stance": "like"
+  },
+  "ids": [
+   "413150"
+  ],
+  "answer": "Stardew Valley | 농장·시뮬레이션 | 싱글 1인, 온라인 2~8인, 로컬 인원 미확인\n물려받은 농장을 정리하고 작물을 기르며 마을 사람들과 관계를 맺습니다. 관련 활동 · 농사\n한국어 UI ✓ · 한국어 자막 미표시 | Steam 2026-12-16 https://store.steampowered.com/app/413150/?l=english",
+  "trace": [
+   {
+    "node": "supervisor",
+    "tool": "find_games",
+    "goals": [
+     "농사"
+    ]
+   },
+   {
+    "node": "documents",
+    "deep": false,
+    "candidates": [
+     "620",
+     "582500",
+     "677160",
+     "865360",
+     "1426210",
+     "413150",
+     "728880"
+    ],
+    "backed": [
+     "413150"
+    ]
+   },
+   {
+    "node": "supervisor",
+    "action": "expand_passages"
+   },
+   {
+    "node": "documents",
+    "deep": true,
+    "candidates": [
+     "620",
+     "582500",
+     "677160",
+     "865360",
+     "1426210",
+     "413150",
+     "728880"
+    ],
+    "backed": [
+     "413150"
+    ]
+   }
+  ]
+ },
+ {
+  "i": 62,
+  "q": "한국어 자막이랑 UI 모두 되는 2인 퍼즐 추천",
+  "fields": {
+   "intent": "search",
+   "mood": "neutral",
+   "topic": "none",
+   "stance": "none"
+  },
+  "ids": [
+   "582500",
+   "677160",
+   "865360"
+  ],
+  "answer": "We Were Here | 퍼즐·어드벤처 | 온라인 2인\n성 안에서 떨어진 두 사람이 무전기로 각자 보이는 단서를 설명해 탈출합니다. 양쪽 모두 마이크가 필요합니다. 온라인 2인 조건에 맞습니다.\n한국어 UI ✓ · 한국어 자막 ✓ | Steam 2026-12-16 https://store.steampowered.com/app/582500/?l=english\n\nWe Were Here Too | 퍼즐·어드벤처 | 온라인 2인\n서로 다른 역할을 맡은 두 사람이 성 안에서 정보를 교환하며 퍼즐을 풉니다. 양쪽 모두 마이크가 필요합니다. 온라인 2인 조건에 맞습니다.\n한국어 UI ✓ · 한국어 자막 ✓ | Steam 2026-12-16 https://store.steampowered.com/app/677160/?l=english\n\nWe Were Here Together | 퍼즐·어드벤처 | 온라인 2인\n남극 기지에서 두 사람이 구조 신호를 따라가며 무전으로 단서를 맞춥니다. 양쪽 모두 마이크가 필요합니다. 온라인 2인 조건에 맞습니다.\n한국어 UI ✓ · 한국어 자막 ✓ | Steam 2026-12-16 https://store.steampowered.com/app/865360/?l=english",
+  "trace": [
+   {
+    "node": "supervisor",
+    "tool": "find_games",
+    "goals": []
+   },
+   {
+    "node": "documents",
+    "deep": false,
+    "candidates": [
+     "620",
+     "582500",
+     "677160",
+     "865360",
+     "477160"
+    ],
+    "backed": [
+     "582500",
+     "677160",
+     "865360",
+     "620",
+     "477160"
+    ]
+   }
+  ]
+ },
+ {
+  "q": "2인 퍼즐 탐험 추천",
+  "trace": [
+   {
+    "node": "supervisor",
+    "tool": "find_games",
+    "goals": [
+     "탐험"
+    ]
+   },
+   {
+    "node": "documents",
+    "deep": false,
+    "candidates": [
+     "620",
+     "582500",
+     "677160",
+     "865360",
+     "477160"
+    ],
+    "backed": []
+   },
+   {
+    "node": "supervisor",
+    "action": "expand_passages"
+   },
+   {
+    "node": "documents",
+    "deep": true,
+    "candidates": [
+     "620",
+     "582500",
+     "677160",
+     "865360",
+     "477160"
+    ],
+    "backed": [
+     "477160"
+    ]
+   }
+  ],
+  "answer": "Human Fall Flat | 퍼즐·플랫포머 | 싱글 1인, 온라인 2~8인, 로컬 인원 미확인\n물리 법칙에 따라 움직이는 캐릭터로 발판과 장애물을 넘어 여러 경로를 탐색합니다. 관련 활동 · 탐험\n한국어 UI ✓ · 한국어 자막 ✓ | Steam 2026-12-16 https://store.steampowered.com/app/477160/?l=english"
+ },
+ {
+  "q": "2인 퍼즐 농사 추천",
+  "trace": [
+   {
+    "node": "supervisor",
+    "tool": "find_games",
+    "goals": [
+     "농사"
+    ]
+   },
+   {
+    "node": "documents",
+    "deep": false,
+    "candidates": [
+     "620",
+     "582500",
+     "677160",
+     "865360",
+     "477160"
+    ],
+    "backed": []
+   },
+   {
+    "node": "supervisor",
+    "action": "expand_passages"
+   },
+   {
+    "node": "documents",
+    "deep": true,
+    "candidates": [
+     "620",
+     "582500",
+     "677160",
+     "865360",
+     "477160"
+    ],
+    "backed": []
+   }
+  ],
+  "answer": "요청한 활동의 근거가 없습니다. 어떤 조건을 바꿀까요?"
+ }
+]
